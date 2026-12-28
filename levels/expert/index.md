@@ -1,6 +1,6 @@
 # EXPERT
 
-[![](<https://docs.datex2.eu/_static/images/LevelsOfDATEXII_3.png>)](</_static/images/LevelsOfDATEXII_3.png>)
+[![](<https://docs.datex2.eu/_static/images/LevelsOfDATEXII_3.png>)](<https://docs.datex2.eu/_static/images/LevelsOfDATEXII_3.png>)
 
 When you are an expert in DATEX II you are able to create your own publications and extensions. This level is aimed at experts on (functional) content modelling.
 
