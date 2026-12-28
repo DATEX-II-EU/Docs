@@ -1,0 +1,110 @@
+body {
+    font-family: object-sans, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue;
+    color: #101218;
+    font-size: min(max(16px, 4vw), 18px);
+    width: 100%;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.bg-blue {
+    background-color: #283583;
+}
+
+a {
+    color: #0099cc;
+    -webkit-transition: color 0.2s;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+h1 {
+    color: #332F21;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0 0 1rem;
+}
+
+h2 {
+    color: #332F21;
+    font-size: 24px;
+    font-weight: 500;
+    margin: 0 0 0.5rem;
+}
+
+h3 {
+    color: #332F21;
+    font-size: 19px;
+    margin: 0 0 0.3rem;
+    font-weight: 500;
+}
+
+header.md-header {
+    padding: 5px 35px 0px 35px;
+    border-width: 0px 0px 5px 0px;
+    border-color: #283583;
+    border-style: solid;
+    background-color: white;
+    color: #283583;
+}
+
+footer div.navigation-items {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    margin-left: auto;
+    margin-right: auto;
+    vertical-align: top;
+    color: white;
+}
+
+footer div.navigation-items div.navigation-item {
+    min-width: 275px;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+footer div.navigation-items div.navigation-item div.year-copyright {
+    padding-top: 1.5rem;
+}
+
+footer div.navigation-items div h2 {
+    color: #f3f5f5;
+    font-size: 22px;
+}
+
+footer div.navigation-items div ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    line-height: 1.25rem;
+}
+
+footer div.navigation-items div ul li a {
+    color: white;
+}
+
+footer div.navigation-items div ul li a:hover {
+    color: #4175e5;
+}
+
+footer div.navigation-items div div {
+    margin-bottom: 10px;
+}
+
+@media only screen and not (min-width: 1220px) {
+    footer div.navigation-items {
+        flex-direction: column;
+    }
+}
+
+.md-nav__link:is(:focus,:hover) {
+    color: #0056b3 !important;
+}

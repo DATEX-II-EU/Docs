@@ -1,0 +1,1 @@
+selection file is checked, the tool do not generate xsd

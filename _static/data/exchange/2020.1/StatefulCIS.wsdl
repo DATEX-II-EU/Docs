@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapbind="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ex="http://datex2.eu/schema/3/exchangeInformation" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://datex2.eu/wsdl/StatefulCIS/2020" xmlns:con="http://datex2.eu/schema/3/messageContainer" xmlns:com="http://datex2.eu/schema/3/common" targetNamespace="http://datex2.eu/wsdl/StatefulCIS/2020" name="StatefulCIS">
+	<documentation>
+		Exchange 2020 Version ( DATEX II 3.x related )
+		This document describes the Exchange 2020 (supporting DATEX II) Stateful CIS service interface
+		This wsdl document is the reference with which each DATEX II Web Service has to be built
+		Refer http://datex2.eu
+	</documentation>
+	
+	<types>
+		<xs:schema targetNamespace="http://datex2.eu/wsdl/StatefulCIS/2020">
+			<xs:import namespace="http://datex2.eu/schema/3/messageContainer" schemaLocation="./DATEXII_3_MessageContainer.xsd"/>
+			<xs:import namespace="http://datex2.eu/schema/3/exchangeInformation" schemaLocation="./DATEXII_3_ExchangeInformation.xsd"/>
+			<!-- Here, the "namespace" MUST be the same as the used DATEXII schema targetNamespace -->
+			<!-- Here, the "schemaLocation" depends on each implementation and MUST be filled  by each developer, for instance  "file:///C:/DATEXII/messageContainer.xsd"-->
+
+			<xs:element name="openSessionInput" type="ex:ExchangeInformation" />
+			<xs:element name="openSessionOutput" type="ex:ExchangeInformation" />
+			
+			<xs:element name="closeSessionInput" type="ex:ExchangeInformation" />
+			<xs:element name="closeSessionOutput" type="ex:ExchangeInformation" />
+			
+			<xs:element name="keepAliveInput" type="ex:ExchangeInformation" />
+			<xs:element name="keepAliveOutput" type="ex:ExchangeInformation" />
+
+			<xs:element name="putCISServiceRequestInput"  type="con:MessageContainer" />			
+			<xs:element name="putCISServiceRequestOutput" type="ex:ExchangeInformation" />			
+			
+			<xs:element name="putCISServiceFeedbackInput"  type="con:MessageContainer" />			
+			<xs:element name="putCISServiceFeedbackOutput" type="ex:ExchangeInformation" />
+		</xs:schema>
+	</types>
+	
+	<message name="openSessionInputMessage">
+		<part name="body" element="tns:openSessionInput"/>
+	</message>
+	<message name="openSessionOutputMessage">
+		<part name="return" element="tns:openSessionOutput"/>
+	</message>
+	<message name="closeSessionInputMessage">
+		<part name="body" element="tns:closeSessionInput"/>
+	</message>
+	<message name="closeSessionOutputMessage">
+		<part name="return" element="tns:closeSessionOutput"/>
+	</message>
+	<message name="keepAliveInputMessage">
+		<part name="body" element="tns:keepAliveInput"/>
+    </message>
+	<message name="keepAliveOutputMessage">
+		<part name="return" element="tns:keepAliveOutput"/>
+	</message>
+	<message name="putCISServiceRequestInputMessage">
+		<part name="body" element="tns:putCISServiceRequestInput"/>
+	</message>
+	<message name="putCISServiceRequestOutputMessage">
+		<part name="return" element="tns:putCISServiceRequestOutput"/>
+	</message>
+	<message name="putCISServiceFeedbackInputMessage">
+		<part name="body" element="tns:putCISServiceFeedbackInput"/>
+	</message>
+	<message name="putCISServiceFeedbackOutputMessage">
+		<part name="return" element="tns:putCISServiceFeedbackOutput"/>
+	</message>
+	
+	<portType name="StatefulCISInterface">
+		<operation name="openSession">
+			<input message="tns:openSessionInputMessage"/>
+			<output message="tns:openSessionOutputMessage"/>
+		</operation>
+		<operation name="closeSession">
+			<input message="tns:closeSessionInputMessage"/>
+			<output message="tns:closeSessionOutputMessage"/>
+		</operation>
+		<operation name="keepAlive">
+			<input message="tns:keepAliveInputMessage"/>
+			<output message="tns:keepAliveOutputMessage"/>
+		</operation>
+		<operation name="putCISServiceRequest">
+			<input message="tns:putCISServiceRequestInputMessage"/>
+			<output message="tns:putCISServiceRequestOutputMessage"/>
+		</operation>
+		<operation name="putCISServiceFeedback">
+			<input message="tns:putCISServiceFeedbackInputMessage"/>
+			<output message="tns:putCISServiceFeedbackOutputMessage"/>
+		</operation>
+	</portType>
+
+	<binding name="StatefulCISSoapBinding" type="tns:StatefulCISInterface">
+		<soapbind:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+		<operation name="openSession">
+			<soapbind:operation soapAction="http://datex2.eu/wsdl/StatefulCIS/2020/openSession" style="document"/>
+			<input>
+				<soapbind:body parts="body" use="literal"/>
+			</input>
+			<output>
+				<soapbind:body parts="return" use="literal"/>
+			</output>
+		</operation>
+		<operation name="closeSession">
+			<soapbind:operation soapAction="http://datex2.eu/wsdl/StatefulCIS/2020/closeSession" style="document"/>
+			<input>
+				<soapbind:body parts="body" use="literal"/>
+			</input>
+			<output>
+				<soapbind:body parts="return" use="literal"/>
+			</output>
+		</operation>
+		<operation name="keepAlive">
+			<soapbind:operation soapAction="http://datex2.eu/wsdl/StatefulCIS/2020/keepAlive" style="document"/>
+			<input>
+				<soapbind:body parts="body" use="literal"/>
+			</input>
+			<output>
+				<soapbind:body parts="return" use="literal"/>
+			</output>
+		</operation>
+		<operation name="putCISServiceRequest">
+			<soapbind:operation soapAction="http://datex2.eu/wsdl/StatefulCIS/2020/putCISServiceRequest" style="document"/>
+			<input>
+				<soapbind:body parts="body" use="literal"/>
+			</input>
+			<output>
+				<soapbind:body parts="return" use="literal"/>
+			</output>
+		</operation>
+		<operation name="putCISServiceFeedback">
+			<soapbind:operation soapAction="http://datex2.eu/wsdl/StatefulCIS/2020/putCISServiceFeedback" style="document"/>
+			<input>
+				<soapbind:body parts="body" use="literal"/>
+			</input>
+			<output>
+				<soapbind:body parts="return" use="literal"/>
+			</output>
+		</operation>
+	</binding>
+
+	<service name="StatefulCISService">
+		<port name="StatefulCISSoapEndPoint" binding="tns:StatefulCISSoapBinding">
+			<soapbind:address location="...../StatefulCISService/2020"/>
+			<!-- Here, the "location" depends on each implementation and MUST be filled  by each developer, for instance "http://localhost:8080/StatefulCISService/2020"-->
+		</port>
+	</service>
+</definitions>

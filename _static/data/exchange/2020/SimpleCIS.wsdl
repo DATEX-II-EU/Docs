@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapbind="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://datex2.eu/wsdl/SimpleCIS/2020" xmlns:con="http://datex2.eu/schema/3/messageContainer" xmlns:ex="http://datex2.eu/schema/3/exchangeInformation" xmlns:com="http://datex2.eu/schema/3/common" targetNamespace="http://datex2.eu/wsdl/SimpleCIS/2020" name="SimpleCIS">
+	<documentation>
+		Exchange 2020 Version ( DATEX II 3.x related )
+		This document describes the Exchange 2020 (supporting DATEX II) Simple CIS service interface
+		This wsdl document is the reference with which each DATEX II Web Service has to be built
+		Refer http://datex2.eu
+	</documentation>
+	
+	<types>
+		<xs:schema targetNamespace="http://datex2.eu/wsdl/SimpleCIS/2020">
+			<xs:import namespace="http://datex2.eu/schema/3/messageContainer" schemaLocation="./DATEXII_3_MessageContainer.xsd"/>
+			<xs:import namespace="http://datex2.eu/schema/3/exchangeInformation" schemaLocation="./DATEXII_3_ExchangeInformation.xsd"/>
+			<!-- Here, the "namespace" MUST be the same as the used DATEXII schema targetNamespace -->
+			<!-- Here, the "schemaLocation" depends on each implementation and MUST be filled  by each developer, for instance  "file:///C:/DATEXII/MessageContainer.xsd"-->
+
+			<xs:element name="putCISServiceRequestInput"  type="con:MessageContainer" />			
+			<xs:element name="putCISServiceRequestOutput" type="ex:ExchangeInformation" />			
+			
+			<xs:element name="putCISServiceFeedbackInput"  type="con:MessageContainer" />			
+			<xs:element name="putCISServiceFeedbackOutput" type="ex:ExchangeInformation" />
+		</xs:schema>
+	</types>
+
+	<message name="putCISServiceRequestInputMessage">
+		<part name="body" element="tns:putCISServiceRequestInput"/>
+	</message>
+	<message name="putCISServiceRequestOutputMessage">
+		<part name="return" element="tns:putCISServiceRequestOutput"/>
+	</message>
+
+	<message name="putCISServiceFeedbackInputMessage">
+		<part name="body" element="tns:putCISServiceFeedbackInput"/>
+	</message>
+	<message name="putCISServiceFeedbackOutputMessage">
+		<part name="return" element="tns:putCISServiceFeedbackOutput"/>
+	</message>
+	
+	<portType name="SimpleCISInterface">
+		<operation name="putCISServiceRequest">
+			<input message="tns:putCISServiceRequestInputMessage"/>
+			<output message="tns:putCISServiceRequestOutputMessage"/>
+		</operation>
+		<operation name="putCISServiceFeedback">
+			<input message="tns:putCISServiceFeedbackInputMessage"/>
+			<output message="tns:putCISServiceFeedbackOutputMessage"/>
+		</operation>
+	</portType>
+	
+	<binding name="SimpleCISSoapBinding" type="tns:SimpleCISInterface">
+		<soapbind:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+		<operation name="putCISServiceRequest">
+			<soapbind:operation soapAction="http://datex2.eu/wsdl/SimpleCIS/2020/putCISServiceRequest" style="document"/>
+			<input>
+				<soapbind:body parts="body" use="literal"/>
+			</input>
+			<output>
+				<soapbind:body parts="return" use="literal"/>
+			</output>
+		</operation>
+		<operation name="putCISServiceFeedback">
+			<soapbind:operation soapAction="http://datex2.eu/wsdl/SimpleCIS/2020/putCISServiceFeedback" style="document"/>
+			<input>
+				<soapbind:body parts="body" use="literal"/>
+			</input>
+			<output>
+				<soapbind:body parts="return" use="literal"/>
+			</output>
+		</operation>
+	</binding>
+	
+	<service name="SimpleCIS">
+		<port name="SimpleCISSoapEndPoint" binding="tns:SimpleCISSoapBinding">
+			<soapbind:address location="...../SimpleCIS/2020"/>
+			<!-- Here, the "location" depends on each implementation and MUST be filled  by each developer, for instance "http://localhost:8080/SimpleCIS/2020"-->
+		</port>
+	</service>
+</definitions>

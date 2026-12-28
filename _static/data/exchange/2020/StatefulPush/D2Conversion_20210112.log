@@ -1,0 +1,49 @@
+11:26:49 AM - [System] - log started with log level = Debug = 3
+11:26:49 AM - [System] - Start loading 'Exchange2020XMI.xml'
+11:26:49 AM - [System] - XMI version is '2.1'
+11:26:49 AM - [System] - Start checking compliance with Level A
+11:26:49 AM - [System] - Model is compliant with Level A
+
+11:27:56 AM - [System] - log started with log level = Debug = 3
+11:27:56 AM - [System] - Start loading 'Exchange2020XMI.xml'
+11:27:56 AM - [System] - XMI version is '2.1'
+11:27:56 AM - [System] - Start checking compliance with Level A
+11:27:56 AM - [System] - Model is compliant with Level A
+
+11:33:11 AM - [System] - log started with log level = Debug = 3
+11:33:11 AM - [System] - Start checking compliance with Level A
+11:33:11 AM - [System] - Model is compliant with Level A
+11:33:11 AM - [System] - Start checking the constrains
+11:33:11 AM - [Warning] - Found that tagged value definition on package Common is empty or missing
+11:33:11 AM - [Warning] - Found that tagged value definition on package D2Payload is empty or missing
+11:33:11 AM - [Debug] - the model has no attribute scope violations
+11:33:11 AM - [Debug] - the model has no illegal order numbers
+11:33:11 AM - [Debug] - the model has no attributes that have a missing data type
+11:33:11 AM - [Debug] - the model has no attributes with attribute tagged value set to yes and upper multiplicity unbounded
+11:33:11 AM - [Debug] - the model has no roles without definitions that point to the same target.
+11:33:11 AM - [Debug] - the model does not contain forbidden cycles.
+11:33:11 AM - [Debug] - the model has no schemaType tagged values that are not allowed.
+11:33:11 AM - [Debug] - the model is according to the naming convention
+11:33:11 AM - [Debug] - the model has no missing definitions on classes.
+11:33:11 AM - [Debug] - the model has no missing definitions on attributes.
+11:33:11 AM - [Debug] - the model has no missing definitions on datatypes,enumerations or enumeration literals.
+11:33:11 AM - [Debug] - the model has no schemaType and schemaTypeInclude tagged values on the same datatype. 
+11:33:11 AM - [Debug] - the model has no targetClass tagged value pointing to a nonexisting class.
+11:33:11 AM - [Debug] - the model has no facets on attributes that violates the rules
+11:33:11 AM - [Debug] - the model has no class scope violations
+11:33:11 AM - [Debug] - the model has no type scope violations
+11:33:11 AM - [Debug] - the model has no namespace name scope violations
+11:33:11 AM - [Debug] - the model has no external namespace violations
+11:33:11 AM - [Debug] - the model has no external component/types violations
+11:33:11 AM - [Debug] - the model has no namespace with prefix not set
+11:33:11 AM - [System] - checking the constrains successful finished
+11:33:11 AM - [System] - Start generating schema.. 
+11:33:11 AM - [Debug] - creation of XML Schema file for namespace http://datex2.eu/schema/3/cisInformation
+11:33:11 AM - [Debug] - creation of XML Schema file for namespace http://datex2.eu/schema/3/exchangeInformation
+11:33:11 AM - [Debug] - creation of XML Schema file for namespace http://datex2.eu/schema/3/informationManagement
+11:33:11 AM - [Debug] - creation of XML Schema file for namespace http://datex2.eu/schema/3/messageContainer
+11:33:11 AM - [Debug] - XML Schema output path D:\home\site\wwwroot\\App_Data\Sessions\a8449c36-a75e-429c-894f-d548244fc625
+11:33:11 AM - [Debug] - saving of XML Schema file DATEXII_3_ExchangeInformation.xsd for namespace http://datex2.eu/schema/3/exchangeInformation
+11:33:11 AM - [Debug] - saving of XML Schema file DATEXII_3_InformationManagement.xsd for namespace http://datex2.eu/schema/3/informationManagement
+11:33:11 AM - [Debug] - saving of XML Schema file DATEXII_3_MessageContainer.xsd for namespace http://datex2.eu/schema/3/messageContainer
+11:33:11 AM - [Debug] - number of classes = 12

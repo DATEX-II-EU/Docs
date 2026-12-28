@@ -1,0 +1,15 @@
+{
+    "forwardingGateway": {
+        "allowedForwardedHosts": [
+          "docs.datex2.eu",
+          "docs.staging.datex2.eu"
+        ]
+    },
+    "responseOverrides": {
+        "404": {
+            "rewrite": "/404.html",
+            "statusCode": 404
+        }
+    },
+    "trailingSlash": "auto"
+}

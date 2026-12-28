@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soapbind="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ex="http://datex2.eu/schema/3/exchangeInformation" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://datex2.eu/wsdl/snapshotPush/2020" xmlns:con="http://datex2.eu/schema/3/messageContainer" xmlns:com="http://datex2.eu/schema/3/common" targetNamespace="http://datex2.eu/wsdl/snapshotPush/2020" name="snapshotPush">
+	<documentation>
+		Exchange 2020 Version ( DATEX II 3.x related )
+		This document describes the Exchange 2020 (supporting DATEX II) Snapshot Push service interface
+		This wsdl document is the reference with which each DATEX II Web Service has to be built
+		Refer http://datex2.eu
+	</documentation>
+	
+	<types>
+		<xs:schema targetNamespace="http://datex2.eu/wsdl/snapshotPush/2020">
+			<xs:import namespace="http://datex2.eu/schema/3/messageContainer" schemaLocation="./DATEXII_3_MessageContainer.xsd"/>
+			<xs:import namespace="http://datex2.eu/schema/3/exchangeInformation" schemaLocation="./DATEXII_3_ExchangeInformation.xsd"/>
+			<!-- Here, the "namespace" MUST be the same as the used DATEXII schema targetNamespace -->
+			<!-- Here, the "schemaLocation" depends on each implementation and MUST be filled  by each developer, for instance  "file:///C:/DATEXII/MessageContainer.xsd"-->
+
+			<xs:element name="putSnapshotDataInput" type="con:MessageContainer" />
+			<xs:element name="putSnapshotDataOutput" type="ex:ExchangeInformation" />			
+		</xs:schema>
+	</types>
+
+	<message name="putSnapshotDataInputMessage">
+		<part name="body" element="tns:putSnapshotDataInput"/>
+	</message>
+	<message name="putSnapshotDataOutputMessage">
+		<part name="return" element="tns:putSnapshotDataOutput"/>
+	</message>
+	
+	<portType name="snapshotPushInterface">
+		<operation name="putSnapshotData">
+			<input message="tns:putSnapshotDataInputMessage"/>
+			<output message="tns:putSnapshotDataOutputMessage"/>
+		</operation>
+	</portType>
+
+	<binding name="snapshotPushSoapBinding" type="tns:snapshotPushInterface">
+		<soapbind:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+		<operation name="putSnapshotData">
+			<soapbind:operation soapAction="http://datex2.eu/wsdl/snapshotPush/2020/putData" style="document"/>
+			<input>
+				<soapbind:body parts="body" use="literal"/>
+			</input>
+			<output>
+				<soapbind:body parts="return" use="literal"/>
+			</output>
+		</operation>
+	</binding>
+	
+	<service name="snapshotPushService">
+		<port name="snapshotPushSoapEndPoint" binding="tns:snapshotPushSoapBinding">
+			<soapbind:address location="...../snapshotPushService/2020"/>
+			<!-- Here, the "location" depends on each implementation and MUST be filled  by each developer, for instance "http://localhost:8080/snapshotPushService/2020"-->
+		</port>
+	</service>
+</definitions>
