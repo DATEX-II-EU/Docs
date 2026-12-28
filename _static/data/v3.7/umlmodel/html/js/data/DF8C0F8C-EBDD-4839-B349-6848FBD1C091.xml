@@ -1,0 +1,8 @@
+tocTab[tocTab.length] = new Array("0.4.1.2:1", "", "DataTypes", "EARoot/EA4/EA1/EA2/EA813.htm", "175.png", "284", "0", "", "Logical diagram0","{5DD1D14B-65BF-43b2-A210-33DBF729B67E}");
+tocTab[tocTab.length] = new Array("0.4.1.2:2", "", "«D2Datatype» Ampere", "EARoot/EA4/EA1/EA2/EA816.htm", "230.png", "E1518", "0", "", "DataType0","{FA8B39AB-B6D5-48d0-AB38-09690849DFB1}");
+tocTab[tocTab.length] = new Array("0.4.1.2:3", "", "«D2Datatype» Bar", "EARoot/EA4/EA1/EA2/EA817.htm", "230.png", "E1519", "0", "", "DataType0","{66BF1BBE-E229-4afe-9995-A6476D829229}");
+tocTab[tocTab.length] = new Array("0.4.1.2:4", "", "«D2Datatype» GramsPerKilowattHour", "EARoot/EA4/EA1/EA2/EA818.htm", "230.png", "E1520", "0", "", "DataType0","{513351CB-18AA-4b31-9019-718BBB2CE183}");
+tocTab[tocTab.length] = new Array("0.4.1.2:5", "", "«D2Datatype» KilogramPerDay", "EARoot/EA4/EA1/EA2/EA819.htm", "230.png", "E1521", "0", "", "DataType0","{A76433B3-1813-4df7-8F2A-CCEB35BE8EE9}");
+tocTab[tocTab.length] = new Array("0.4.1.2:6", "", "«D2Datatype» Units", "EARoot/EA4/EA1/EA2/EA820.htm", "230.png", "E1522", "0", "", "DataType0","{62A9F7CF-F773-4b29-860E-A61A7979E6AF}");
+tocTab[tocTab.length] = new Array("0.4.1.2:7", "", "«D2Datatype» Volt", "EARoot/EA4/EA1/EA2/EA821.htm", "230.png", "E1523", "0", "", "DataType0","{EE590BCF-2FAE-4d13-8A45-B61396C0FE71}");
+tocTab[tocTab.length] = new Array("0.4.1.2:8", "", "«D2Datatype» Watt", "EARoot/EA4/EA1/EA2/EA822.htm", "230.png", "E1524", "0", "", "DataType0","{8BAA1048-E0F6-46f3-A2C4-3A0CA0FA716B}");

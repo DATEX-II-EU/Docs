@@ -1,0 +1,4 @@
+tocTab[tocTab.length] = new Array("0.4.1.3:1", "", "EnergyInfrastructureStatusPublication", "EARoot/EA4/EA1/EA3/EA823.htm", "175.png", "285", "0", "", "Logical diagram0","{C0620C06-8E32-4e0b-966F-4F300B6B32E8}");
+tocTab[tocTab.length] = new Array("0.4.1.3:2", "", "«D2Class» EnergyInfrastructureStatusPublication", "EARoot/EA4/EA1/EA3/EA830.htm", "5.png", "E1530", "0", "", "Class0","{A9380D5A-802B-4095-9035-51D0A131A32E}");
+tocTab[tocTab.length] = new Array("0.4.1.3:3", "", "«D2Class» EnergyRateUpdate", "EARoot/EA4/EA1/EA3/EA831.htm", "5.png", "E1531", "0", "", "Class0","{AF0B0FE5-A5D5-4cb8-BA8F-5FFC35D906D4}");
+tocTab[tocTab.length] = new Array("0.4.1.3:4", "", "«D2Class» PlannedRefillPointStatus", "EARoot/EA4/EA1/EA3/EA832.htm", "5.png", "E1532", "0", "", "Class0","{6D87DACC-41CC-48c8-8CD3-0CF3981172AB}");

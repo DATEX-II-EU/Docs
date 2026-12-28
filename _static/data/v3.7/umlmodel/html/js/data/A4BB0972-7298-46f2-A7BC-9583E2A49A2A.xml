@@ -1,0 +1,14 @@
+tocTab[tocTab.length] = new Array("0.4.2.3:1", "", "Enumerations", "EARoot/EA4/EA2/EA3/EA898.htm", "175.png", "291", "0", "", "Logical diagram0","{8D9E787C-C237-40c2-8BB2-C1D7AEB811BF}");
+tocTab[tocTab.length] = new Array("0.4.2.3:2", "", "«D2Enumeration» AccessibilityEnum", "EARoot/EA4/EA2/EA3/EA901.htm", "247.png", "E1579", "0", "", "Enumeration0","{805D5609-3272-4b16-AAA8-754854A3B4A1}");
+tocTab[tocTab.length] = new Array("0.4.2.3:3", "", "«D2Enumeration» AvailabilityEnum", "EARoot/EA4/EA2/EA3/EA902.htm", "247.png", "E1580", "0", "", "Enumeration0","{4BA8A776-0274-4a46-8CE3-7F1F862B4E1F}");
+tocTab[tocTab.length] = new Array("0.4.2.3:4", "", "«D2Enumeration» EquipmentTypeEnum", "EARoot/EA4/EA2/EA3/EA903.htm", "247.png", "E1581", "0", "", "Enumeration0","{E48B2CE8-D18F-448f-A383-7E375F389EC7}");
+tocTab[tocTab.length] = new Array("0.4.2.3:5", "", "«D2Enumeration» ImageFormatEnum", "EARoot/EA4/EA2/EA3/EA904.htm", "247.png", "E1582", "0", "", "Enumeration0","{8C08C69E-A804-43d7-A9DB-4F8508110634}");
+tocTab[tocTab.length] = new Array("0.4.2.3:6", "", "«D2Enumeration» OpeningStatusEnum", "EARoot/EA4/EA2/EA3/EA905.htm", "247.png", "E1583", "0", "", "Enumeration0","{0A7D0023-6037-4651-8FF4-267A07FB25EC}");
+tocTab[tocTab.length] = new Array("0.4.2.3:7", "", "«D2Enumeration» OperationStatusEnum", "EARoot/EA4/EA2/EA3/EA906.htm", "247.png", "E1584", "0", "", "Enumeration0","{19513802-8BF7-489a-8677-9E54D85276C8}");
+tocTab[tocTab.length] = new Array("0.4.2.3:8", "", "«D2Enumeration» OrganisationTypeEnum", "EARoot/EA4/EA2/EA3/EA907.htm", "247.png", "E1585", "0", "", "Enumeration0","{1D95063B-BD4C-4ae7-9576-EC677A454F60}");
+tocTab[tocTab.length] = new Array("0.4.2.3:9", "", "«D2Enumeration» ReservationTypeEnum", "EARoot/EA4/EA2/EA3/EA908.htm", "247.png", "E1586", "0", "", "Enumeration0","{E2424B8B-C1E4-4bd3-B090-F3E380FA0313}");
+tocTab[tocTab.length] = new Array("0.4.2.3:10", "", "«D2Enumeration» ServiceFacilityTypeEnum", "EARoot/EA4/EA2/EA3/EA909.htm", "247.png", "E1587", "0", "", "Enumeration0","{B1BE596F-290E-46d6-AC20-D85EB715FBC2}");
+tocTab[tocTab.length] = new Array("0.4.2.3:11", "", "«D2Enumeration» TypeOfIdentifierEnum", "EARoot/EA4/EA2/EA3/EA910.htm", "247.png", "E1588", "0", "", "Enumeration0","{62319488-AA8A-4958-989A-CDA33446F9E3}");
+tocTab[tocTab.length] = new Array("0.4.2.3:12", "", "«D2Enumeration» TypeOfIdentifierEnumExtended", "EARoot/EA4/EA2/EA3/EA911.htm", "247.png", "E1589", "0", "", "Enumeration0","{CF4EA10D-4A49-4e88-B306-093D8F76811D}");
+tocTab[tocTab.length] = new Array("0.4.2.3:13", "", "«D2Enumeration» UnitOfTimeEnum", "EARoot/EA4/EA2/EA3/EA912.htm", "247.png", "E1590", "0", "", "Enumeration0","{10480E74-846A-435a-9CE0-DC32FE998C23}");
+tocTab[tocTab.length] = new Array("0.4.2.3:14", "", "«D2Enumeration» UserTypeEnum", "EARoot/EA4/EA2/EA3/EA913.htm", "247.png", "E1591", "0", "", "Enumeration0","{57C712DB-C82F-453b-B09E-D32D183EF0D7}");

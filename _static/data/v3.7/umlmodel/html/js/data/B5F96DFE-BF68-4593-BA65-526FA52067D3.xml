@@ -1,0 +1,5 @@
+tocTab[tocTab.length] = new Array("0.4.2.9.3:1", "", "Right", "EARoot/EA4/EA2/EA9/EA3/EA1014.htm", "175.png", "303", "0", "", "Logical diagram0","{58FFFF6B-ABDB-4c64-A1FD-08090F7884F1}");
+tocTab[tocTab.length] = new Array("0.4.2.9.3:2", "", "«D2Class» Credential", "EARoot/EA4/EA2/EA9/EA3/EA1017.htm", "5.png", "E1666", "0", "", "Class0","{C58EBAB5-D13A-4cbd-9FE4-C12F6D149CA5}");
+tocTab[tocTab.length] = new Array("0.4.2.9.3:3", "", "«D2Class» CredentialAssigned", "EARoot/EA4/EA2/EA9/EA3/EA1018.htm", "5.png", "E1667", "0", "", "Class0","{DB63DED7-5AD4-460a-BC94-24F5DD775ECB}");
+tocTab[tocTab.length] = new Array("0.4.2.9.3:4", "", "«D2Class» RateDiscount", "EARoot/EA4/EA2/EA9/EA3/EA1019.htm", "5.png", "E1668", "0", "", "Class0","{E2F28215-DDA5-41cf-A178-76864036706B}");
+tocTab[tocTab.length] = new Array("0.4.2.9.3:5", "", "«D2VersionedIdentifiable» RightSpecification", "EARoot/EA4/EA2/EA9/EA3/EA1020.htm", "5.png", "E1669", "0", "", "Class0","{14CC9F6F-1C30-4705-A627-4AD573BCA0E7}");

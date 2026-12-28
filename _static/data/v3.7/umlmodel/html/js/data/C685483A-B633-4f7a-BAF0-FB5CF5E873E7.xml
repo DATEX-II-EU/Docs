@@ -1,0 +1,8 @@
+tocTab[tocTab.length] = new Array("0.4.2.9:1", "", "Rates", "EARoot/EA4/EA2/EA9/EA972.htm", "175.png", "301", "0", "", "Logical diagram0","{829D78A3-7D8B-475a-A33A-DA853C2DF89F}");
+tocTab[tocTab.length] = new Array("0.4.2.9:2", "", "RatesPublication", "EARoot/EA4/EA2/EA9/EA974.htm", "175.png", "300", "0", "", "Logical diagram0","{41058516-146E-44e0-B22E-7EBF84D75C7B}");
+tocTab[tocTab.length] = new Array("0.4.2.9:3", "", "«D2Class» RateTableByReference", "EARoot/EA4/EA2/EA9/EA981.htm", "5.png", "E1639", "0", "", "Class0","{863408BB-1015-4236-993D-3292BCD6A189}");
+tocTab[tocTab.length] = new Array("0.4.2.9.1", "1", "«D2Package» Eligibility", "EARoot/EA4/EA2/EA9/EA1/EA989.htm", "4.png", "", "", "{618649E5-48C8-4ca2-A4AB-6832D3543F37}", "Package");
+tocTab[tocTab.length] = new Array("0.4.2.9.2", "1", "«D2Package» Rates", "EARoot/EA4/EA2/EA9/EA2/EA998.htm", "4.png", "", "", "{DF8AD5B0-8C39-4b1b-9602-979C1EE0AF64}", "Package");
+tocTab[tocTab.length] = new Array("0.4.2.9.3", "1", "«D2Package» Right", "EARoot/EA4/EA2/EA9/EA3/EA1016.htm", "4.png", "", "", "{B5F96DFE-BF68-4593-BA65-526FA52067D3}", "Package");
+tocTab[tocTab.length] = new Array("0.4.2.9.4", "1", "«D2Package» Payment", "EARoot/EA4/EA2/EA9/EA4/EA1023.htm", "4.png", "", "", "{5BCB3B63-FF7D-4d0b-BEFE-E88B10E4E8E5}", "Package");
+tocTab[tocTab.length] = new Array("0.4.2.9.5", "1", "«D2Package» Enumerations", "EARoot/EA4/EA2/EA9/EA5/EA1027.htm", "4.png", "", "", "{5DF07D58-39F4-4c1c-AF72-35B49A2D8883}", "Package");

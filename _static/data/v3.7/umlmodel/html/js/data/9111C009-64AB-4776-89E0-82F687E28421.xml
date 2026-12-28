@@ -1,0 +1,9 @@
+tocTab[tocTab.length] = new Array("0.4.9.1.2:1", "", "TrafficRegulation", "EARoot/EA4/EA9/EA1/EA2/EA1746.htm", "175.png", "264", "0", "", "Logical diagram0","{89E18AEE-DEAD-400d-8923-B25507EA8F9D}");
+tocTab[tocTab.length] = new Array("0.4.9.1.2:2", "", "«D2Class» GddPictogramIdentification", "EARoot/EA4/EA9/EA1/EA2/EA1752.htm", "5.png", "E1366", "0", "", "Class0","{DDC5D110-FA3F-4064-AC4D-4BA1A63C1A85}");
+tocTab[tocTab.length] = new Array("0.4.9.1.2:3", "", "«D2Class» LegalBasis", "EARoot/EA4/EA9/EA1/EA2/EA1753.htm", "5.png", "E1367", "0", "", "Class0","{AC441524-7C02-4f66-A963-7830FB99EEB6}");
+tocTab[tocTab.length] = new Array("0.4.9.1.2:4", "", "«D2Class» MainSign", "EARoot/EA4/EA9/EA1/EA2/EA1754.htm", "5.png", "E1368", "0", "", "Class0","{91EBFFD4-3856-4dc1-980B-56C6114E685D}");
+tocTab[tocTab.length] = new Array("0.4.9.1.2:5", "", "«D2VersionedIdentifiable» PermitInformation", "EARoot/EA4/EA9/EA1/EA2/EA1755.htm", "5.png", "E1369", "0", "", "Class0","{EC9ED593-6FD4-4d6f-8CDE-6726C858ECC6}");
+tocTab[tocTab.length] = new Array("0.4.9.1.2:6", "", "«D2Class» PermitSubjectToFee", "EARoot/EA4/EA9/EA1/EA2/EA1756.htm", "5.png", "E1370", "0", "", "Class0","{1178CA03-373A-4bc3-AF4A-095974F2B730}");
+tocTab[tocTab.length] = new Array("0.4.9.1.2:7", "", "«D2Class» RoadSign", "EARoot/EA4/EA9/EA1/EA2/EA1757.htm", "5.png", "E1371", "0", "", "Class0","{0F5A97D7-51AB-4177-BF62-3D7FC985EA7B}");
+tocTab[tocTab.length] = new Array("0.4.9.1.2:8", "", "«D2Class» SupplementaryPanel", "EARoot/EA4/EA9/EA1/EA2/EA1758.htm", "5.png", "E1372", "0", "", "Class0","{08AF9E85-8A3B-4a7d-99A1-4EC10513F97A}");
+tocTab[tocTab.length] = new Array("0.4.9.1.2:9", "", "«D2VersionedIdentifiable» TrafficRegulation", "EARoot/EA4/EA9/EA1/EA2/EA1759.htm", "5.png", "E1373", "0", "", "Class0","{6D9369EC-4C01-47f7-AB39-2B8AC7C9C4D2}");

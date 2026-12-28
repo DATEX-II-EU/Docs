@@ -1,0 +1,434 @@
+<?xml  version='1.0' encoding='windows-1252' ?>
+<xmi:XMI xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1" xmlns:uml="http://schema.omg.org/spec/UML/2.1" xmlns:UML_Profile_for_DATEX_II="http://www.sparxsystems.com/profiles/UML_Profile_for_DATEX_II/1.0">
+	<xmi:Documentation exporter="Enterprise Architect" exporterVersion="6.5" exporterID="1624"/>
+	<uml:Model xmi:type="uml:Model" name="EA_Model" visibility="public">
+		<packagedElement xmi:type="uml:Package" xmi:id="EAPK_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0" name="SituationExtension" visibility="public">
+			<ownedComment xmi:type="uml:Comment" xmi:id="EAID_D2926821_663B_477a_9912_1074450E3716" body="The SituationExtension namespace remains open for addition during the lifecycle of one major revision of DATEX II.&#xA;The DATEX II backwards compatibility guarantee applies - elements here will not change in ways that break XML validation - but the namespace itself may gain additional elements in subsequent minor revisions.&#xA;"/>
+			<packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_B0FFCF4C_B889_45cd_B44C_FE3970C4EFFD" name="RoadOrCarriagewayOrLaneManagementTypeExtended" visibility="public">
+				<ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_EE9CE179_CB55_46f5_8171_C439961D286B" name="lengthRestriction" visibility="public"/>
+				<ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="EAID_723E20CC_281F_4dd6_85DD_4BF641165D50" name="widthRestriction" visibility="public"/>
+				<generalization xmi:type="uml:Generalization" xmi:id="EAID_B6FB354F_636B_406a_8471_7A969048E643" general="EAID_C76C4E19_C7D9_4938_8BA5_8B5CDD35137A" isSubstitutable="true"/>
+			</packagedElement>
+		</packagedElement>
+		<UML_Profile_for_DATEX_II:D2Enumeration base_Enumeration="EAID_B0FFCF4C_B889_45cd_B44C_FE3970C4EFFD" definition="Management actions (chosen from an extended set) relating to road, carriageway or lane usage."/>
+		<UML_Profile_for_DATEX_II:D2Literal base_EnumerationLiteral="EAID_EE9CE179_CB55_46f5_8171_C439961D286B"/>
+		<UML_Profile_for_DATEX_II:D2Literal base_EnumerationLiteral="EAID_723E20CC_281F_4dd6_85DD_4BF641165D50"/>
+		<UML_Profile_for_DATEX_II:D2LevelBExtension base_Generalization="EAID_B6FB354F_636B_406a_8471_7A969048E643"/>
+		<UML_Profile_for_DATEX_II:D2Namespace base_Package="EAPK_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0" prefix="sitx" definition="Extension of Situation namespace"/>
+	</uml:Model>
+	<xmi:Extension extender="Enterprise Architect" extenderID="6.5">
+		<elements>
+			<element xmi:idref="EAPK_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0" xmi:type="uml:Package" name="SituationExtension" scope="public">
+				<model package2="EAID_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0" package="EAPK_E1407A8C_C9B7_4e32_A8FF_CF4B769A80CC" tpos="0" ea_localid="187" ea_eleType="package"/>
+				<properties isSpecification="false" sType="Package" nType="0" scope="public" stereotype="D2Namespace"/>
+				<project author="COR19759" version="1.0" phase="1.0" created="2025-02-17 15:27:39" modified="2025-02-17 15:27:39" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags>
+					<tag xmi:id="EAID_465BEE89_8E02_0c8e_B317_20B6012E2EDD" name="definition" value="Extension of Situation namespace" modelElement="EAID_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0"/>
+					<tag xmi:id="EAID_0D89D20E_9D07_cb9d_B704_4877F2B2E334" name="prefix" value="sitx" modelElement="EAID_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0"/>
+					<tag xmi:id="EAID_6F40CEE6_F8FF_bbf8_8C6D_D12709C6255B" name="version" modelElement="EAID_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0"/>
+				</tags>
+				<xrefs value="$XREFPROP=$XID={021A24A6-345B-4722-A7C8-9DFB3271AA6B}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=D2Namespace;GUID={BED082D8-AAD9-491c-AA57-03E93D00643F};FQName=UML Profile for DATEX II::D2Namespace;@ENDSTEREO;$DES;$CLT={D85F76C9-6EAF-4c89-8CBB-4A6F0BD738B0}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<extendedProperties tagged="0" package_name="Extension"/>
+				<packageproperties version="1.0"/>
+				<paths/>
+				<times created="2025-02-17 15:27:39" modified="2025-02-17 15:27:39"/>
+				<flags iscontrolled="0" isprotected="0" usedtd="0" logxml="0"/>
+			</element>
+			<element xmi:idref="EAID_D2926821_663B_477a_9912_1074450E3716" xmi:type="uml:Note" scope="public">
+				<model package="EAPK_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0" tpos="0" ea_localid="1330" ea_eleType="element"/>
+				<properties documentation="The SituationExtension namespace remains open for addition during the lifecycle of one major revision of DATEX II.&#xA;The DATEX II backwards compatibility guarantee applies - elements here will not change in ways that break XML validation - but the namespace itself may gain additional elements in subsequent minor revisions.&#xA;" isSpecification="false" sType="Note" nType="0" scope="public"/>
+				<project author="COR19759" version="1.0" phase="1.0" created="2025-02-17 15:29:01" modified="2025-02-17 15:32:23" complexity="1" status="Proposed"/>
+				<code gentype="&lt;none&gt;"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags/>
+				<xrefs/>
+				<extendedProperties tagged="0" package_name="SituationExtension"/>
+			</element>
+			<element xmi:idref="EAID_B0FFCF4C_B889_45cd_B44C_FE3970C4EFFD" xmi:type="uml:Enumeration" name="RoadOrCarriagewayOrLaneManagementTypeExtended" scope="public">
+				<model package="EAPK_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0" tpos="0" ea_localid="1331" ea_eleType="element"/>
+				<properties isSpecification="false" sType="Enumeration" nType="0" scope="public" stereotype="D2Enumeration" isRoot="false" isLeaf="false" isAbstract="false"/>
+				<project author="COR19759" version="1.0" phase="1.0" created="2025-02-17 15:34:17" modified="2025-02-17 15:34:51" complexity="1" status="Proposed"/>
+				<code gentype="Java"/>
+				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
+				<tags>
+					<tag xmi:id="EAID_465BEE89_C99C_cec9_8478_3907ACDC0E8D" name="definition" value="Management actions (chosen from an extended set) relating to road, carriageway or lane usage." modelElement="EAID_B0FFCF4C_B889_45cd_B44C_FE3970C4EFFD"/>
+					<tag xmi:id="EAID_8D3D7693_2626_2726_92B3_09225D8E3DB2" name="regulatoryContext" modelElement="EAID_B0FFCF4C_B889_45cd_B44C_FE3970C4EFFD"/>
+				</tags>
+				<xrefs value="$XREFPROP=$XID={89C7A2DC-12B8-481f-A709-79019807620B}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=D2Enumeration;GUID={2B28E656-16F0-4400-BB80-9452CDB19D22};FQName=UML Profile for DATEX II::D2Enumeration;@ENDSTEREO;$DES;$CLT={B0FFCF4C-B889-45cd-B44C-FE3970C4EFFD}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<extendedProperties tagged="0" package_name="SituationExtension"/>
+				<attributes>
+					<attribute xmi:idref="EAID_EE9CE179_CB55_46f5_8171_C439961D286B" name="lengthRestriction" scope="Public">
+						<initial/>
+						<documentation/>
+						<model ea_localid="4269" ea_guid="{EE9CE179-CB55-46f5-8171-C439961D286B}"/>
+						<properties derived="0" precision="0" collection="false" length="0" static="0" duplicates="0" changeability="changeable"/>
+						<coords ordered="0" scale="0"/>
+						<containment containment="Not Specified" position="0"/>
+						<stereotype stereotype="D2Literal"/>
+						<bounds lower="1" upper="1"/>
+						<options/>
+						<style/>
+						<styleex value="IsLiteral=1;volatile=0;union=0;"/>
+						<tags>
+							<tag xmi:id="EAID_465BEE89_8682_1586_9A12_37EB38985771" name="definition" value="A vehicle length restriction is in operation."/>
+							<tag xmi:id="EAID_0818D9FC_5255_4c52_942D_E7252F967D16" name="order" value="101"/>
+							<tag xmi:id="EAID_8D3D7693_A44C_27a4_8753_425D5F27FF47" name="regulatoryContext"/>
+						</tags>
+						<xrefs value="$XREFPROP=$XID={A573171A-D157-4e97-8A26-5B9AE1396C09}$XID;$NAM=Stereotypes$NAM;$TYP=attribute property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=D2Literal;GUID={49880959-4435-4332-96CC-708E27B3326E};FQName=UML Profile for DATEX II::D2Literal;@ENDSTEREO;$DES;$CLT={EE9CE179-CB55-46f5-8171-C439961D286B}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+					</attribute>
+					<attribute xmi:idref="EAID_723E20CC_281F_4dd6_85DD_4BF641165D50" name="widthRestriction" scope="Public">
+						<initial/>
+						<documentation/>
+						<model ea_localid="4270" ea_guid="{723E20CC-281F-4dd6-85DD-4BF641165D50}"/>
+						<properties derived="0" precision="0" collection="false" length="0" static="0" duplicates="0" changeability="changeable"/>
+						<coords ordered="0" scale="0"/>
+						<containment containment="Not Specified" position="0"/>
+						<stereotype stereotype="D2Literal"/>
+						<bounds lower="1" upper="1"/>
+						<options/>
+						<style/>
+						<styleex value="IsLiteral=1;volatile=0;union=0;"/>
+						<tags>
+							<tag xmi:id="EAID_465BEE89_8682_1586_A87A_DE4EE0BB0DC2" name="definition" value="A vehicle width restriction is in operation."/>
+							<tag xmi:id="EAID_0818D9FC_5255_4c52_8CFC_6771FBB166DC" name="order" value="102"/>
+							<tag xmi:id="EAID_8D3D7693_A44C_27a4_88F4_F29569696759" name="regulatoryContext"/>
+						</tags>
+						<xrefs value="$XREFPROP=$XID={A7B0948A-FE6E-4cca-AB4C-6F09852935CD}$XID;$NAM=Stereotypes$NAM;$TYP=attribute property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=D2Literal;GUID={49880959-4435-4332-96CC-708E27B3326E};FQName=UML Profile for DATEX II::D2Literal;@ENDSTEREO;$DES;$CLT={723E20CC-281F-4dd6-85DD-4BF641165D50}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+					</attribute>
+				</attributes>
+				<links>
+					<Generalization xmi:id="EAID_B6FB354F_636B_406a_8471_7A969048E643" start="EAID_B0FFCF4C_B889_45cd_B44C_FE3970C4EFFD" end="EAID_C76C4E19_C7D9_4938_8BA5_8B5CDD35137A"/>
+				</links>
+			</element>
+		</elements>
+		<connectors>
+			<connector xmi:idref="EAID_B6FB354F_636B_406a_8471_7A969048E643">
+				<source xmi:idref="EAID_B0FFCF4C_B889_45cd_B44C_FE3970C4EFFD">
+					<model ea_localid="1331" type="Enumeration" name="RoadOrCarriagewayOrLaneManagementTypeExtended"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="false"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</source>
+				<target xmi:idref="EAID_C76C4E19_C7D9_4938_8BA5_8B5CDD35137A">
+					<model ea_localid="777" type="Enumeration" name="RoadOrCarriagewayOrLaneManagementTypeEnum"/>
+					<role visibility="Public" targetScope="instance"/>
+					<type aggregation="none" containment="Unspecified"/>
+					<constraints/>
+					<modifiers isOrdered="false" changeable="none" isNavigable="true"/>
+					<style value="Union=0;Derived=0;AllowDuplicates=0;"/>
+					<documentation/>
+					<xrefs/>
+					<tags/>
+				</target>
+				<model ea_localid="1208"/>
+				<properties ea_type="Generalization" stereotype="D2LevelBExtension" direction="Source -&gt; Destination"/>
+				<parameterSubstitutions/>
+				<documentation/>
+				<appearance linemode="3" linecolor="-1" linewidth="0" seqno="0" headStyle="0" lineStyle="0"/>
+				<labels mb="«D2LevelBExtension»"/>
+				<extendedProperties conditional="«D2LevelBExtension»" virtualInheritance="0"/>
+				<style/>
+				<xrefs value="$XREFPROP=$XID={8E576300-D25F-4184-A019-46DC5B7699FF}$XID;$NAM=Stereotypes$NAM;$TYP=connector property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@STEREO;Name=D2LevelBExtension;GUID={9A6150B7-2BB8-445f-A22D-F002597F38C5};FQName=UML Profile for DATEX II::D2LevelBExtension;@ENDSTEREO;$DES;$CLT={B6FB354F-636B-406a-8471-7A969048E643}$CLT;$SUP=&lt;none&gt;$SUP;$ENDXREF;"/>
+				<tags/>
+			</connector>
+		</connectors>
+		<primitivetypes>
+			<packagedElement xmi:type="uml:Package" xmi:id="EAPrimitiveTypesPackage" name="EA_PrimitiveTypes_Package" visibility="public"/>
+		</primitivetypes>
+		<profiles>
+			<uml:Profile xmlns:uml="http://schema.omg.org/spec/UML/2.1/" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmi:version="2.1" xmi:id="58A528D2-C" nsPrefix="UML_Profile_for_DATEX_II" name="UML Profile for DATEX II" metamodelReference="mmref01">
+				<ownedComment xmi:type="uml:Comment" xmi:id="comment01" annotatedElement="58A528D2-C">
+					<body>UML Profile for DATEX II Version:1.0</body>
+				</ownedComment>
+				<packageImport xmi:id="mmref01">
+					<importedPackage href="http://schema.omg.org/spec/UML/2.1/"/>
+				</packageImport>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2Package" name="D2Package">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Package-base_Package" name="base_Package" association="Package_D2Package">
+						<type href="http://schema.omg.org/spec/UML/2.1/Package"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Package-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Package_D2Package" name="A_Package_D2Package" memberEnd="extension_D2Package D2Package-base_Package">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2Package" name="extension_D2Package" type="D2Package" isComposite="true" lower="0" upper="1" memberEnd="extension_D2Package D2Package-base_Package"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2Enumeration" name="D2Enumeration">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Enumeration-base_Enumeration" name="base_Enumeration" association="Enumeration_D2Enumeration">
+						<type href="http://schema.omg.org/spec/UML/2.1/Enumeration"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Enumeration-regulatoryContext" name="regulatoryContext">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Enumeration-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Enumeration_D2Enumeration" name="A_Enumeration_D2Enumeration" memberEnd="extension_D2Enumeration D2Enumeration-base_Enumeration">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2Enumeration" name="extension_D2Enumeration" type="D2Enumeration" isComposite="true" lower="0" upper="1" memberEnd="extension_D2Enumeration D2Enumeration-base_Enumeration"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2Namespace" name="D2Namespace">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Namespace-base_Package" name="base_Package" association="Package_D2Namespace">
+						<type href="http://schema.omg.org/spec/UML/2.1/Package"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Namespace-version" name="version">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Namespace-prefix" name="prefix">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Namespace-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Package_D2Namespace" name="A_Package_D2Namespace" memberEnd="extension_D2Namespace D2Namespace-base_Package">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2Namespace" name="extension_D2Namespace" type="D2Namespace" isComposite="true" lower="0" upper="1" memberEnd="extension_D2Namespace D2Namespace-base_Package"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2Datatype" name="D2Datatype">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Datatype-base_DataType" name="base_DataType" association="DataType_D2Datatype">
+						<type href="http://schema.omg.org/spec/UML/2.1/DataType"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Datatype-facets" name="facets">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Datatype-regulatoryContext" name="regulatoryContext">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Datatype-schemaType" name="schemaType">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Datatype-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Datatype-schemaTypeInclude" name="schemaTypeInclude">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="DataType_D2Datatype" name="A_DataType_D2Datatype" memberEnd="extension_D2Datatype D2Datatype-base_DataType">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2Datatype" name="extension_D2Datatype" type="D2Datatype" isComposite="true" lower="0" upper="1" memberEnd="extension_D2Datatype D2Datatype-base_DataType"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2ModelRoot" name="D2ModelRoot">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-base_Class" name="base_Class" association="Class_D2ModelRoot">
+						<type href="http://schema.omg.org/spec/UML/2.1/Class"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-version" name="version">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-extensionName" name="extensionName">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-extensionVersion" name="extensionVersion">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-rootElement" name="rootElement">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-regulatoryContext" name="regulatoryContext">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-profileName" name="profileName">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-profileVersion" name="profileVersion">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2ModelRoot-modelBaseVersion" name="modelBaseVersion">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Class_D2ModelRoot" name="A_Class_D2ModelRoot" memberEnd="extension_D2ModelRoot D2ModelRoot-base_Class">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2ModelRoot" name="extension_D2ModelRoot" type="D2ModelRoot" isComposite="true" lower="0" upper="1" memberEnd="extension_D2ModelRoot D2ModelRoot-base_Class"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2Identifiable" name="D2Identifiable">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Identifiable-base_Class" name="base_Class" association="Class_D2Identifiable">
+						<type href="http://schema.omg.org/spec/UML/2.1/Class"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Identifiable-regulatoryContext" name="regulatoryContext">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Identifiable-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Class_D2Identifiable" name="A_Class_D2Identifiable" memberEnd="extension_D2Identifiable D2Identifiable-base_Class">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2Identifiable" name="extension_D2Identifiable" type="D2Identifiable" isComposite="true" lower="0" upper="1" memberEnd="extension_D2Identifiable D2Identifiable-base_Class"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="ExternalNamespace" name="ExternalNamespace">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalNamespace-base_Package" name="base_Package" association="Package_ExternalNamespace">
+						<type href="http://schema.omg.org/spec/UML/2.1/Package"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalNamespace-namespaceUri" name="namespaceUri">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalNamespace-prefix" name="prefix">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalNamespace-description" name="description">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalNamespace-schemaLocation" name="schemaLocation">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Package_ExternalNamespace" name="A_Package_ExternalNamespace" memberEnd="extension_ExternalNamespace ExternalNamespace-base_Package">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_ExternalNamespace" name="extension_ExternalNamespace" type="ExternalNamespace" isComposite="true" lower="0" upper="1" memberEnd="extension_ExternalNamespace ExternalNamespace-base_Package"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="ExternalClass" name="ExternalClass">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalClass-base_Class" name="base_Class" association="Class_ExternalClass">
+						<type href="http://schema.omg.org/spec/UML/2.1/Class"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalClass-schemaName" name="schemaName">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalClass-description" name="description">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Class_ExternalClass" name="A_Class_ExternalClass" memberEnd="extension_ExternalClass ExternalClass-base_Class">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_ExternalClass" name="extension_ExternalClass" type="ExternalClass" isComposite="true" lower="0" upper="1" memberEnd="extension_ExternalClass ExternalClass-base_Class"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2Literal" name="D2Literal">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Literal-base_Attribute" name="base_Attribute" association="Attribute_D2Literal">
+						<type href="http://schema.omg.org/spec/UML/2.1/Attribute"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Literal-regulatoryContext" name="regulatoryContext">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Literal-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Literal-order" name="order">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Attribute_D2Literal" name="A_Attribute_D2Literal" memberEnd="extension_D2Literal D2Literal-base_Attribute">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2Literal" name="extension_D2Literal" type="D2Literal" isComposite="true" lower="0" upper="1" memberEnd="extension_D2Literal D2Literal-base_Attribute"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="ExternalType" name="ExternalType">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalType-base_DataType" name="base_DataType" association="DataType_ExternalType">
+						<type href="http://schema.omg.org/spec/UML/2.1/DataType"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalType-schemaName" name="schemaName">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="ExternalType-description" name="description">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="DataType_ExternalType" name="A_DataType_ExternalType" memberEnd="extension_ExternalType ExternalType-base_DataType">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_ExternalType" name="extension_ExternalType" type="ExternalType" isComposite="true" lower="0" upper="1" memberEnd="extension_ExternalType ExternalType-base_DataType"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2Class" name="D2Class">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Class-base_Class" name="base_Class" association="Class_D2Class">
+						<type href="http://schema.omg.org/spec/UML/2.1/Class"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Class-regulatoryContext" name="regulatoryContext">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Class-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Class_D2Class" name="A_Class_D2Class" memberEnd="extension_D2Class D2Class-base_Class">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2Class" name="extension_D2Class" type="D2Class" isComposite="true" lower="0" upper="1" memberEnd="extension_D2Class D2Class-base_Class"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2LevelBExtension" name="D2LevelBExtension">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2LevelBExtension-base_Generalization" name="base_Generalization" association="Generalization_D2LevelBExtension">
+						<type href="http://schema.omg.org/spec/UML/2.1/Generalization"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Generalization_D2LevelBExtension" name="A_Generalization_D2LevelBExtension" memberEnd="extension_D2LevelBExtension D2LevelBExtension-base_Generalization">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2LevelBExtension" name="extension_D2LevelBExtension" type="D2LevelBExtension" isComposite="true" lower="0" upper="1" memberEnd="extension_D2LevelBExtension D2LevelBExtension-base_Generalization"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2VersionedIdentifiable" name="D2VersionedIdentifiable">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2VersionedIdentifiable-base_Class" name="base_Class" association="Class_D2VersionedIdentifiable">
+						<type href="http://schema.omg.org/spec/UML/2.1/Class"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2VersionedIdentifiable-regulatoryContext" name="regulatoryContext">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2VersionedIdentifiable-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Class_D2VersionedIdentifiable" name="A_Class_D2VersionedIdentifiable" memberEnd="extension_D2VersionedIdentifiable D2VersionedIdentifiable-base_Class">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2VersionedIdentifiable" name="extension_D2VersionedIdentifiable" type="D2VersionedIdentifiable" isComposite="true" lower="0" upper="1" memberEnd="extension_D2VersionedIdentifiable D2VersionedIdentifiable-base_Class"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2Attribute" name="D2Attribute">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Attribute-base_Attribute" name="base_Attribute" association="Attribute_D2Attribute">
+						<type href="http://schema.omg.org/spec/UML/2.1/Attribute"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Attribute-targetClass" name="targetClass">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Attribute-schemaName" name="schemaName">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Attribute-regulatoryContext" name="regulatoryContext">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Attribute-schemaAttribute" name="schemaAttribute">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Attribute-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Attribute-order" name="order">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Attribute_D2Attribute" name="A_Attribute_D2Attribute" memberEnd="extension_D2Attribute D2Attribute-base_Attribute">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2Attribute" name="extension_D2Attribute" type="D2Attribute" isComposite="true" lower="0" upper="1" memberEnd="extension_D2Attribute D2Attribute-base_Attribute"/>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Stereotype" xmi:id="D2Relation" name="D2Relation">
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Relation-base_Composition" name="base_Composition" association="Composition_D2Relation">
+						<type href="http://schema.omg.org/spec/UML/2.1/Composition"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Relation-regulatoryContext" name="regulatoryContext">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Relation-definition" name="definition">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+					<ownedAttribute xmi:type="uml:Property" xmi:id="D2Relation-order" name="order">
+						<type href="http://schema.omg.org/spec/UML/2.1/String"/>
+					</ownedAttribute>
+				</packagedElement>
+				<packagedElement xmi:type="uml:Extension" xmi:id="Composition_D2Relation" name="A_Composition_D2Relation" memberEnd="extension_D2Relation D2Relation-base_Composition">
+					<ownedEnd xmi:type="uml:ExtensionEnd" xmi:id="extension_D2Relation" name="extension_D2Relation" type="D2Relation" isComposite="true" lower="0" upper="1" memberEnd="extension_D2Relation D2Relation-base_Composition"/>
+				</packagedElement>
+			</uml:Profile>
+		</profiles>
+		<diagrams>
+			<diagram xmi:id="EAID_7C11EB7B_B960_4e47_81B8_02BD5FB8DF7F">
+				<model package="EAPK_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0" localID="257" owner="EAPK_D85F76C9_6EAF_4c89_8CBB_4A6F0BD738B0"/>
+				<properties name="SituationExtension" type="Logical"/>
+				<project author="COR19759" version="1.0" created="2025-02-17 15:28:25" modified="2025-02-17 15:37:20"/>
+				<style1 value="ShowPrivate=1;ShowProtected=1;ShowPublic=1;HideRelationships=0;Locked=0;Border=1;HighlightForeign=1;PackageContents=1;SequenceNotes=0;ScalePrintImage=0;PPgs.cx=0;PPgs.cy=0;DocSize.cx=827;DocSize.cy=1169;ShowDetails=0;Orientation=P;Zoom=100;ShowTags=0;OpParams=1;VisibleAttributeDetail=0;ShowOpRetType=1;ShowIcons=1;CollabNums=0;HideProps=0;ShowReqs=0;ShowCons=0;PaperSize=9;HideParents=0;UseAlias=0;HideAtts=0;HideOps=0;HideStereo=0;HideElemStereo=0;ShowTests=0;ShowMaint=0;ConnectorNotation=UML 2.1;ExplicitNavigability=0;ShowShape=1;AllDockable=0;AdvancedElementProps=1;AdvancedFeatureProps=1;AdvancedConnectorProps=1;m_bElementClassifier=1;SPT=1;ShowNotes=0;SuppressBrackets=0;SuppConnectorLabels=0;PrintPageHeadFoot=0;ShowAsList=0;"/>
+				<style2 value="ExcludeRTF=0;DocAll=0;HideQuals=0;AttPkg=1;ShowTests=0;ShowMaint=0;SuppressFOC=1;MatrixActive=0;SwimlanesActive=1;KanbanActive=0;MatrixLineWidth=1;MatrixLineClr=0;MatrixLocked=0;TConnectorNotation=UML 2.1;TExplicitNavigability=0;AdvancedElementProps=1;AdvancedFeatureProps=1;AdvancedConnectorProps=1;m_bElementClassifier=1;SPT=1;MDGDgm=;STBLDgm=;ShowNotes=0;VisibleAttributeDetail=0;ShowOpRetType=1;SuppressBrackets=0;SuppConnectorLabels=0;PrintPageHeadFoot=0;ShowAsList=0;SuppressedCompartments=;Theme=:119;SaveTag=8C8EC175;"/>
+				<swimlanes value="locked=false;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;"/>
+				<matrixitems value="locked=false;matrixactive=false;swimlanesactive=true;kanbanactive=false;width=1;clrLine=0;"/>
+				<extendedProperties/>
+				<persistentstyle value="DGS=On=0:CNT=8:W=120:H=40:SG=0:SGH=0:AEB=0:;AR=0;DCL=0;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;Swimlanes=locked=false;orientation=0;width=0;inbar=false;names=false;color=-1;bold=false;fcol=0;tcol=-1;ofCol=-1;ufCol=-1;hl=1;ufh=0;hh=0;cls=0;bw=0;hli=0;bro=0;SwimlaneFont=lfh:-10,lfw:0,lfi:0,lfu:0,lfs:0,lfface:Calibri,lfe:0,lfo:0,lfchar:1,lfop:0,lfcp:0,lfq:0,lfpf=0,lfWidth=0;;"/>
+				<xrefs/>
+				<elements>
+					<element geometry="Left=467;Top=335;Right=702;Bottom=437;" subject="EAID_B0FFCF4C_B889_45cd_B44C_FE3970C4EFFD" seqno="1" style="DUID=5908EE39;HideIcon=0;"/>
+					<element geometry="Left=78;Top=146;Right=298;Bottom=625;" subject="EAID_C76C4E19_C7D9_4938_8BA5_8B5CDD35137A" seqno="2" style="DUID=76858010;NSL=0;BCol=-1;BFol=-1;LCol=-1;LWth=-1;fontsz=0;bold=0;black=0;italic=0;ul=0;charset=0;pitch=0;HideIcon=0;"/>
+					<element geometry="Left=27;Top=31;Right=333;Bottom=126;" subject="EAID_D2926821_663B_477a_9912_1074450E3716" seqno="3" style="DUID=AF24B5D8;"/>
+					<element geometry="SX=0;SY=0;EX=0;EY=0;EDGE=4;$LLB=;LLT=;LMT=;LMB=CX=86:CY=14:OX=0:OY=0:HDN=0:BLD=0:ITA=0:UND=0:CLR=-1:ALN=1:DIR=0:ROT=0;LRT=;LRB=;IRHS=;ILHS=;Path=;" subject="EAID_B6FB354F_636B_406a_8471_7A969048E643" style="Mode=3;EOID=76858010;SOID=5908EE39;Color=-1;LWidth=0;Hidden=0;"/>
+				</elements>
+			</diagram>
+		</diagrams>
+	</xmi:Extension>
+</xmi:XMI>

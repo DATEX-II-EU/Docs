@@ -1,0 +1,11 @@
+tocTab[tocTab.length] = new Array("0.4.2.6:1", "", "Facility", "EARoot/EA4/EA2/EA6/EA923.htm", "175.png", "294", "0", "", "Logical diagram0","{E1CEC902-A327-4f73-A6AC-6FC01A1DED0E}");
+tocTab[tocTab.length] = new Array("0.4.2.6:2", "", "FacilityStatus", "EARoot/EA4/EA2/EA6/EA925.htm", "175.png", "295", "0", "", "Logical diagram0","{1910CE12-2CE5-4cf9-9AEC-DBE09698A4CC}");
+tocTab[tocTab.length] = new Array("0.4.2.6:3", "", "«D2Class» Amenities", "EARoot/EA4/EA2/EA6/EA933.htm", "5.png", "E1603", "0", "", "Class0","{EAB76B32-C6B8-4694-9049-F401E89E6761}");
+tocTab[tocTab.length] = new Array("0.4.2.6:4", "", "«D2Class» AssociatedFacility", "EARoot/EA4/EA2/EA6/EA934.htm", "5.png", "E1604", "0", "", "Class0","{4B2B42A8-12A1-477f-AA43-5DF546B4951C}");
+tocTab[tocTab.length] = new Array("0.4.2.6:5", "", "«D2Class» ExternalIdentifier", "EARoot/EA4/EA2/EA6/EA935.htm", "5.png", "E1605", "0", "", "Class0","{3BCB514C-712F-40a0-A9E2-D77BF5AB9961}");
+tocTab[tocTab.length] = new Array("0.4.2.6:6", "", "«D2Class» Facility", "EARoot/EA4/EA2/EA6/EA936.htm", "5.png", "E1606", "0", "", "Class0","{162E394F-B59D-4ed2-BB57-C223E3955596}");
+tocTab[tocTab.length] = new Array("0.4.2.6:7", "", "«D2VersionedIdentifiable» FacilityObject", "EARoot/EA4/EA2/EA6/EA937.htm", "5.png", "E1607", "0", "", "Class0","{BE79E700-DCFF-4eff-B5BD-0BF22E575A7D}");
+tocTab[tocTab.length] = new Array("0.4.2.6:8", "", "«D2Class» FacilityObjectStatus", "EARoot/EA4/EA2/EA6/EA938.htm", "5.png", "E1608", "0", "", "Class0","{7D78F506-0298-4f75-857B-5295EBA8706D}");
+tocTab[tocTab.length] = new Array("0.4.2.6:9", "", "«D2Class» FacilityStatus", "EARoot/EA4/EA2/EA6/EA939.htm", "5.png", "E1609", "0", "", "Class0","{0F97E012-2B50-4c33-9775-A9485617C4B5}");
+tocTab[tocTab.length] = new Array("0.4.2.6:10", "", "«D2Enumeration» FacilityTypeEnum", "EARoot/EA4/EA2/EA6/EA940.htm", "247.png", "E1611", "0", "", "Enumeration0","{7981F42D-90A9-4a05-B790-02A56F195251}");
+tocTab[tocTab.length] = new Array("0.4.2.6:11", "", "«D2Class» Image", "EARoot/EA4/EA2/EA6/EA941.htm", "5.png", "E1610", "0", "", "Class0","{32BD9D32-E2F0-4dea-992E-610D0CE3B04E}");

@@ -1,0 +1,4 @@
+tocTab[tocTab.length] = new Array("0.4.9.2:1", "", "DataTypes", "EARoot/EA4/EA9/EA2/EA1797.htm", "175.png", "268", "0", "", "Logical diagram0","{CC7ACAE1-61FC-42e5-ADEC-E416D6FBCA54}");
+tocTab[tocTab.length] = new Array("0.4.9.2:2", "", "«D2Datatype» AmountOfMoney", "EARoot/EA4/EA9/EA2/EA1800.htm", "230.png", "E1406", "0", "", "DataType0","{E3352D0B-6724-43c2-B460-643C103FF5C5}");
+tocTab[tocTab.length] = new Array("0.4.9.2:3", "", "«D2Datatype» Duration", "EARoot/EA4/EA9/EA2/EA1801.htm", "230.png", "E1407", "0", "", "DataType0","{14DB87FB-0ACE-4c0e-A868-D84589D821CB}");
+tocTab[tocTab.length] = new Array("0.4.9.2:4", "", "«D2Datatype» GddPictogramCategoryCode", "EARoot/EA4/EA9/EA2/EA1802.htm", "230.png", "E1408", "0", "", "DataType0","{E8DBC4B8-8A8D-48d8-A024-442B5A04CD8E}");

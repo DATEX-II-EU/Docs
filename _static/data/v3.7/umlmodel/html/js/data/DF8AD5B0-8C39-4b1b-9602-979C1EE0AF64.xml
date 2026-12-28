@@ -1,0 +1,15 @@
+tocTab[tocTab.length] = new Array("0.4.2.9.2:1", "", "«D2Class» GeneralRateInformation", "EARoot/EA4/EA2/EA9/EA2/EA999.htm", "5.png", "E1650", "0", "", "Class0","{3328DD0F-9C81-4962-98B2-4E7E0BA5C327}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:2", "", "«D2Class» AmountInCurrency", "EARoot/EA4/EA2/EA9/EA2/EA1000.htm", "5.png", "E1651", "0", "", "Class0","{B6A3A0C6-60CB-45bf-8498-D089C1E84581}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:3", "", "«D2Class» FreeOfCharge", "EARoot/EA4/EA2/EA9/EA2/EA1001.htm", "5.png", "E1652", "0", "", "Class0","{C8B046B1-5193-44b8-B5CD-AC81E2195BAB}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:4", "", "«D2Class» RateLineCollection", "EARoot/EA4/EA2/EA9/EA2/EA1002.htm", "5.png", "E1653", "0", "", "Class0","{0B6E9C1F-3E9B-40b7-BFC9-3A4E6F3AAA98}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:5", "", "«D2Class» RateLine", "EARoot/EA4/EA2/EA9/EA2/EA1003.htm", "5.png", "E1654", "0", "", "Class0","{34ED67BC-9FBD-4b93-ADA9-457F27808451}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:6", "", "«D2Class» RateLineTax", "EARoot/EA4/EA2/EA9/EA2/EA1004.htm", "5.png", "E1655", "0", "", "Class0","{4C0E90FE-FD3C-482b-9B6D-95302F5F5F15}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:7", "", "«D2VersionedIdentifiable» RateMatrix", "EARoot/EA4/EA2/EA9/EA2/EA1005.htm", "5.png", "E1656", "0", "", "Class0","{4E859399-FF0E-4e07-9518-42C56F747250}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:8", "", "«D2Class» Rates", "EARoot/EA4/EA2/EA9/EA2/EA1006.htm", "5.png", "E1657", "0", "", "Class0","{00C079F4-2223-4193-A133-3CAE4541356C}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:9", "", "«D2VersionedIdentifiable» RateTable", "EARoot/EA4/EA2/EA9/EA2/EA1007.htm", "5.png", "E1658", "0", "", "Class0","{87DC8F9B-4BE4-45d8-992D-64E8ABF99E13}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:10", "", "«D2Class» RateMatrixByReference", "EARoot/EA4/EA2/EA9/EA2/EA1008.htm", "5.png", "E1659", "0", "", "Class0","{C9E5B228-4B35-4bdf-8263-669024816243}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:11", "", "«D2Class» RatesPublication", "EARoot/EA4/EA2/EA9/EA2/EA1009.htm", "5.png", "E1660", "0", "", "Class0","{57000314-19FB-43b8-AE11-CF7679CB44B3}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:12", "", "«D2Class» RelativeTimeRates", "EARoot/EA4/EA2/EA9/EA2/EA1010.htm", "5.png", "E1661", "0", "", "Class0","{3BB84F4F-2C12-422b-A72A-3FF1EF6235ED}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:13", "", "«D2Class» Surcharge", "EARoot/EA4/EA2/EA9/EA2/EA1011.htm", "5.png", "E1662", "0", "", "Class0","{87720EC3-E526-466c-8F78-1EE888108153}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:14", "", "«D2Class» UnknownRates", "EARoot/EA4/EA2/EA9/EA2/EA1012.htm", "5.png", "E1663", "0", "", "Class0","{DC9BF283-3431-4c1c-9B26-85480A851A49}");
+tocTab[tocTab.length] = new Array("0.4.2.9.2:15", "", "«D2Class» UnspecifiedRates", "EARoot/EA4/EA2/EA9/EA2/EA1013.htm", "5.png", "E1664", "0", "", "Class0","{2D581728-5051-4f6b-950F-C6ADCDA5D7FD}");

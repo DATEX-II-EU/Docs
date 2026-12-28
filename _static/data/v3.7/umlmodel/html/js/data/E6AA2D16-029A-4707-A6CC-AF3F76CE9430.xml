@@ -1,0 +1,6 @@
+tocTab[tocTab.length] = new Array("0.4.2.1:1", "", "DataTypes", "EARoot/EA4/EA2/EA1/EA882.htm", "175.png", "289", "0", "", "Logical diagram0","{2CB6CEEB-3235-47d1-8DA2-85B35FE667A0}");
+tocTab[tocTab.length] = new Array("0.4.2.1:2", "", "«D2Datatype» AmountOfMoney", "EARoot/EA4/EA2/EA1/EA889.htm", "230.png", "E1571", "0", "", "DataType0","{FDA5B74B-F946-47a3-ADF7-4DF5D8C553C3}");
+tocTab[tocTab.length] = new Array("0.4.2.1:3", "", "«D2Datatype» CurrencyCode", "EARoot/EA4/EA2/EA1/EA890.htm", "230.png", "E1572", "0", "", "DataType0","{8A0A454A-6F1D-4609-A7E1-DD970446A075}");
+tocTab[tocTab.length] = new Array("0.4.2.1:4", "", "«D2Datatype» Duration", "EARoot/EA4/EA2/EA1/EA891.htm", "230.png", "E1573", "0", "", "DataType0","{74CE4372-FDCB-4a4d-9B6A-115DC0538809}");
+tocTab[tocTab.length] = new Array("0.4.2.1:5", "", "«D2Datatype» SquareMetres", "EARoot/EA4/EA2/EA1/EA892.htm", "230.png", "E1574", "0", "", "DataType0","{E69839A0-B5FC-4955-B1C3-54CA339F334E}");
+tocTab[tocTab.length] = new Array("0.4.2.1:6", "", "«D2Datatype» TimeZone", "EARoot/EA4/EA2/EA1/EA893.htm", "230.png", "E1575", "0", "", "DataType0","{9D525B06-522F-40fb-9FD4-9174BA70120E}");

@@ -1,0 +1,3 @@
+tocTab[tocTab.length] = new Array("0.4.1.4:1", "", "EnergyInfrastructureTablePublication", "EARoot/EA4/EA1/EA4/EA833.htm", "175.png", "286", "0", "", "Logical diagram0","{0E5A50AA-4404-4d1c-8601-9640C2EF9BFB}");
+tocTab[tocTab.length] = new Array("0.4.1.4:2", "", "«D2Class» ElectricEnergy", "EARoot/EA4/EA1/EA4/EA842.htm", "5.png", "E1540", "0", "", "Class0","{E551A79F-89EF-4410-9711-8BCB82800A7B}");
+tocTab[tocTab.length] = new Array("0.4.1.4:3", "", "«D2Class» EnergyInfrastructureTablePublication", "EARoot/EA4/EA1/EA4/EA843.htm", "5.png", "E1541", "0", "", "Class0","{4D5584FA-F309-473d-ABCB-1827FA50DA66}");

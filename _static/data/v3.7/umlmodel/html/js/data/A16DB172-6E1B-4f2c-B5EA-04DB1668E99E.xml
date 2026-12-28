@@ -1,0 +1,13 @@
+tocTab[tocTab.length] = new Array("0.4.2.8:1", "", "Organisation", "EARoot/EA4/EA2/EA8/EA956.htm", "175.png", "298", "0", "", "Logical diagram0","{95BA4A79-741C-455c-84DD-BB9263AE3E2B}");
+tocTab[tocTab.length] = new Array("0.4.2.8:2", "", "OrganisationPublication", "EARoot/EA4/EA2/EA8/EA958.htm", "175.png", "299", "0", "", "Logical diagram0","{E95FFBC0-57C3-49aa-8638-3CC5E7511675}");
+tocTab[tocTab.length] = new Array("0.4.2.8:3", "", "«D2Class» ContactPerson", "EARoot/EA4/EA2/EA8/EA961.htm", "5.png", "E1623", "0", "", "Class0","{2F2783F9-A791-43b0-BB2D-CBC9E5F13F13}");
+tocTab[tocTab.length] = new Array("0.4.2.8:4", "", "«D2Class» OrganisationUnit", "EARoot/EA4/EA2/EA8/EA962.htm", "5.png", "E1624", "0", "", "Class0","{752CC801-71C3-4482-BF8B-5330801583B3}");
+tocTab[tocTab.length] = new Array("0.4.2.8:5", "", "«D2VersionedIdentifiable» ReferenceableOrganisation", "EARoot/EA4/EA2/EA8/EA963.htm", "5.png", "E1625", "0", "", "Class0","{44C84213-90B9-4db7-BD3C-10A333FA04DC}");
+tocTab[tocTab.length] = new Array("0.4.2.8:6", "", "«D2Class» UndefinedOrganisation", "EARoot/EA4/EA2/EA8/EA964.htm", "5.png", "E1626", "0", "", "Class0","{19A1D273-66D5-4ae6-87CA-1A05E18D3627}");
+tocTab[tocTab.length] = new Array("0.4.2.8:7", "", "«D2Class» UnknownOrganisation", "EARoot/EA4/EA2/EA8/EA965.htm", "5.png", "E1627", "0", "", "Class0","{7FB450D8-BE85-4af4-992C-9E1D114BF101}");
+tocTab[tocTab.length] = new Array("0.4.2.8:8", "", "«D2Class» ContactInformation", "EARoot/EA4/EA2/EA8/EA966.htm", "5.png", "E1628", "0", "", "Class0","{5BDAA6A2-94AE-4c59-9F03-883C82D1CEB0}");
+tocTab[tocTab.length] = new Array("0.4.2.8:9", "", "«D2Class» Organisation", "EARoot/EA4/EA2/EA8/EA967.htm", "5.png", "E1629", "0", "", "Class0","{B928E4CA-D263-47ff-BD84-9458EE01F05E}");
+tocTab[tocTab.length] = new Array("0.4.2.8:10", "", "«D2Class» OrganisationByReference", "EARoot/EA4/EA2/EA8/EA968.htm", "5.png", "E1630", "0", "", "Class0","{206906BB-F239-4818-BEF0-10B2429D5E78}");
+tocTab[tocTab.length] = new Array("0.4.2.8:11", "", "«D2Class» OrganisationPublication", "EARoot/EA4/EA2/EA8/EA969.htm", "5.png", "E1631", "0", "", "Class0","{27ACB99E-FEDF-49c7-8CDE-1D504C99A99E}");
+tocTab[tocTab.length] = new Array("0.4.2.8:12", "", "«D2VersionedIdentifiable» OrganisationTable", "EARoot/EA4/EA2/EA8/EA970.htm", "5.png", "E1632", "0", "", "Class0","{FD0D86D9-0A34-40f8-868F-B43D67941BC9}");
+tocTab[tocTab.length] = new Array("0.4.2.8:13", "", "«D2Class» AnOrganisation", "EARoot/EA4/EA2/EA8/EA971.htm", "5.png", "E1633", "0", "", "Class0","{8682D257-B1B8-4901-B08C-0F1DC3B376E7}");

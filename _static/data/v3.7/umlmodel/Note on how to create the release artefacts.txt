@@ -1,0 +1,35 @@
+Note on how to create the release artifacts
+
+From release 3.6 we have only QEA files.
+
+Ideally "compact" the full model for each file before commit (v16 under Settings | Integrity)
+Start with the full UML model.
+Empty PIM shouldn't need touched in a minor revision.
+The NamespacesForImport are simply the XMI exports with each namespace selected in turn.
+
+AssembledModelsForConvenience
+Work from the full model deleting namespaces and saving models.
+At each step, tidy up the PayloadPublication::classes diagram, and check if the D2Payload::D2Payload diagram needs tidied, between deleting namespaces and finally saving the model.
+
+DatexIIStableV3Namespaces - by convention stable seems to mean frozen in CEN documents. 
+In 3.7 we would have liked to remove the old Facilities and EnergyInfrastructure but Parking depends on the former so just leave them. 
+All other the PayloadPublication sub-packages are stable, and it's only extensions that should be removed.
+From Extension remove OpenlrBinary, GnssExtension, and SituationExtension (which is not any CEN doc)
+and from each of CommonExtension and LocationExtension remove the Draft package. Tidy the Extension package diagram.
+
+DatexIISituationVmsTrafficData - delete everything but those, including all extensions under the top-level extension package (arguable policy but that's what we've done).
+
+DatexIISituation - delete Vms and TrafficData
+
+DatexIILocation - delete Situation. Delete the 2 diagrams in PayloadPublication, one is now empty and the other has no value being here without any payload classes.
+
+DatexIICommon - delete LocationReferencing.
+Compact all models.
+
+HTML
+Select D2Payload
+Title: DATEX II Model
+Output to: Choose a clean folder
+Header Image: choose the DATEX II logo (9% scaled)
+Otherwise defaults.
+Test with Chrome with --allow-file-access-from-files

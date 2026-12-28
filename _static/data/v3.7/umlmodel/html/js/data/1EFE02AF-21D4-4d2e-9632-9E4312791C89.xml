@@ -1,0 +1,11 @@
+tocTab[tocTab.length] = new Array("0.4.2.7:1", "", "OperatingHours", "EARoot/EA4/EA2/EA7/EA942.htm", "175.png", "296", "0", "", "Logical diagram0","{B35D8F96-5528-4212-AF60-DCC4D30720BB}");
+tocTab[tocTab.length] = new Array("0.4.2.7:2", "", "OperatingHoursPublication", "EARoot/EA4/EA2/EA7/EA944.htm", "175.png", "297", "0", "", "Logical diagram0","{F58485A5-6952-4803-B953-111098B6E5BB}");
+tocTab[tocTab.length] = new Array("0.4.2.7:3", "", "«D2Class» ClosureInformation", "EARoot/EA4/EA2/EA7/EA947.htm", "5.png", "E1613", "0", "", "Class0","{913DBEFC-DB6F-4130-A7FA-C9A51EB166A9}");
+tocTab[tocTab.length] = new Array("0.4.2.7:4", "", "«D2Class» OpenAllHours", "EARoot/EA4/EA2/EA7/EA948.htm", "5.png", "E1614", "0", "", "Class0","{8C3E9978-2DF9-44be-B1CD-B7616C4C4DB4}");
+tocTab[tocTab.length] = new Array("0.4.2.7:5", "", "«D2Class» OperatingHours", "EARoot/EA4/EA2/EA7/EA949.htm", "5.png", "E1615", "0", "", "Class0","{1334128D-27BF-45b9-B9D5-58ED14CD1591}");
+tocTab[tocTab.length] = new Array("0.4.2.7:6", "", "«D2Class» OperatingHoursByReference", "EARoot/EA4/EA2/EA7/EA950.htm", "5.png", "E1616", "0", "", "Class0","{0C6C4D35-A0A5-467f-965A-9DAAB8B1BF68}");
+tocTab[tocTab.length] = new Array("0.4.2.7:7", "", "«D2Class» OperatingHoursPublication", "EARoot/EA4/EA2/EA7/EA951.htm", "5.png", "E1617", "0", "", "Class0","{010FB345-3788-460c-99CA-2FF3DD5FFF2C}");
+tocTab[tocTab.length] = new Array("0.4.2.7:8", "", "«D2VersionedIdentifiable» OperatingHoursSpecification", "EARoot/EA4/EA2/EA7/EA952.htm", "5.png", "E1618", "0", "", "Class0","{E5D0EBDA-172B-462e-BB0F-0D650C59396E}");
+tocTab[tocTab.length] = new Array("0.4.2.7:9", "", "«D2VersionedIdentifiable» OperatingHoursTable", "EARoot/EA4/EA2/EA7/EA953.htm", "5.png", "E1619", "0", "", "Class0","{14074450-CCB3-46cf-81E0-8F6E53B6DA02}");
+tocTab[tocTab.length] = new Array("0.4.2.7:10", "", "«D2Class» UndefinedOperatingHours", "EARoot/EA4/EA2/EA7/EA954.htm", "5.png", "E1620", "0", "", "Class0","{81DC782B-B8E3-415a-BC68-0FD703A6ADB9}");
+tocTab[tocTab.length] = new Array("0.4.2.7:11", "", "«D2Class» UnknownOperatingHours", "EARoot/EA4/EA2/EA7/EA955.htm", "5.png", "E1621", "0", "", "Class0","{1A953F8A-5F64-4758-87EE-4F401C7D69B5}");
