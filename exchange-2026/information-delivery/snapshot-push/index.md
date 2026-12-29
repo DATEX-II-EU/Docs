@@ -44,7 +44,7 @@ The "Snapshot Push" exchange pattern is described by the following subclauses.
 
 In a snapshot push context the client provides a mechanism to receive data from action taken at a supplier site invoking specific resources / methods offered by the client.
 
-The snapshot push client provides a mechanism to the snapshot push supplier to push currently available data, also called "snapshot" of information, i.e. current information at supplier system or last retrieved information for sampled data (see Annex F).
+The snapshot push client provides a mechanism to the snapshot push supplier to push currently available data, also called "snapshot" of information, i.e. current information at supplier system or last retrieved information for sampled data (see [Annex F](<https://docs.datex2.eu/exchange-2026/annex/annex-f-data-delivery-background-stateless-and-stateful-information-with-information-life-cycle-management/index.md>)).
 
 In the context of the "Snapshot Push" FEP +EP framework, to enable interoperability among client and supplier, all rules defined in this clause apply.
 
@@ -99,7 +99,7 @@ Dynamic Information information related are:
 - Payload message.
 
   - Simple payload messages can be exchanged within this FEP+EP.
-  - Payload messages should be delivered wrapped into a container (see basic exchange data model in Annex C) with exchange data.
+  - Payload messages should be delivered wrapped into a container (see basic exchange data model in [Annex C](<https://docs.datex2.eu/exchange-2026/annex/annex-c-basic-exchange-data-model-and-data-dictionary/index.md>)) with exchange data.
   - Payload messages contain payload update timestamp which can be used to understand when payload has been updated for error management and processing saving.
 
 ## State Diagrams
@@ -222,7 +222,7 @@ The "Snapshot Push" SOAP web services implementation is defined according to the
 
 In the "Snapshot Push" SOAP webservice exchange interface, the SOAP WSDL client method to implement putSnapshotData shall be the WSDL method named "putSnapshotData" which shall accept as input a "MessageContainer" XML message data structure and shall return an "ExchangeInformation" XML message data structure.
 
-Messages are implemented by SOAP protocol adding SOAP envelope information.The corresponding WSDL file is given in [ANNEX I.3](<https://docs.datex2.eu/exchange-2026/annex/annex-i-wsdl-definition/index.md#i3-snapshot-push-soap-wsdl-definition>).
+Messages are implemented by SOAP protocol adding SOAP envelope information. The corresponding WSDL file is given in [ANNEX I.3](<https://docs.datex2.eu/exchange-2026/annex/annex-i-wsdl-definition/index.md#i3-snapshot-push-soap-wsdl-definition>).
 
 Specific xsd definition profiled for the Snapshot Push FEP+EP are available here.
 

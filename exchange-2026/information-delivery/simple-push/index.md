@@ -51,7 +51,7 @@ The simple push client provides two mechanism to the simple push supplier to pus
 - a "push" method is intended to push "available data" which had not yet been delivered to the client, based on some supplier side logic and status,
 - a "snapshot push" is intended to push "all currently available data", also called "snapshot" of information, i.e. current information at supplier system or last retrieved information for sampled data (see [Annex F](<https://docs.datex2.eu/exchange-2026/annex/annex-f-data-delivery-background-stateless-and-stateful-information-with-information-life-cycle-management/index.md>)). this snapshot push method is used for synchronisation purposes among client and supplier.
 
-Besides these push data delivery methods the simple push client also provides a "keep alive" method to implement link monitoring capabilities among client and supplier, the keep alive method is used from the supplier to advise the client when no information updates are to be delivered, so the supplier delivers a "keep alive" message to check and enable the client to check that echange systems and network connection are available, despite the supplier doesn't need to exchange payload content. "Keep Alive messaged are delivered by the supplier to the client, according a time interval which is defined among them.
+Besides these push data delivery methods the simple push client also provides a "keep alive" method to implement link monitoring capabilities among client and supplier, the keep alive method is used from the supplier to advise the client when no information updates are to be delivered, so the supplier delivers a "keep alive" message to check and enable the client to check that echange systems and network connection are available, despite the supplier doesn't need to exchange payload content. "Keep Alive messaged are delivered by the supplier to the client, according to a time interval which is defined among them.
 
 In the context of this "Simple Push" FEP +EP framework, to enable interoperability among client and supplier, all rules defined in this clause apply.
 
@@ -118,7 +118,7 @@ Dynamic Information information related are:
 
 Different messages or supplier / client interactions (invoked method) are exchanged in Simple Push which are needed to manage synchronisation, payload exchange, link monitoring. These are formally contained in messages pushed to a client by a supplier or in messages returned from client to supplier.
 
-| **Interaction<br>message** | **Direction<br>supplier client** | **Designation** | **Description** | **Exchanged<br>information** | **Optional** |
+| Interaction<br>message | Direction<br>supplier client | Designation | Description | Exchanged<br>information | Optional |
 | --- | --- | --- | --- | --- | --- |
 | Payload Push | Direct | putData | Push delivery of payload, which has to be delivered from supplier to client.<br>Exchange information such as client and supplier identification and exchange status may be provided to easy controls. | Payload +<br>Exchange<br>Information<br>(MessageContainer) | N |
 | Snapshot Payload Push | Direct | putSnapshotData | Push delivery of current available payload, i.e. snapshot after a first initialised session in case of first connection or after an explicit snapshot realignment request from the client. Exchange information such as client and supplier identification and exchange status may be provided to easy controls. | Snapshot Payload +<br>Exchange<br>Information<br>(MessageContainer) | Y |

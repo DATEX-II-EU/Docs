@@ -1,4 +1,4 @@
-# Information Delivery FEP +EP PIM and SOAP WS PSM definition
+# Information Delivery FEP + EP PIM and SOAP WS PSM definition
 
 The following sections will describe Information Delivery Exchange Pattern for chosen Functional Exchange profiles.
 

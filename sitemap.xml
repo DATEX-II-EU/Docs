@@ -4,6 +4,9 @@
         <loc>https://docs.datex2.eu/</loc>
       </url>
       <url>
+        <loc>https://docs.datex2.eu/abbreviations/</loc>
+      </url>
+      <url>
         <loc>https://docs.datex2.eu/downloads/</loc>
       </url>
       <url>
@@ -88,33 +91,6 @@
         <loc>https://docs.datex2.eu/exchange-2026/</loc>
       </url>
       <url>
-        <loc>https://docs.datex2.eu/exchange-2026/00-terms-and-definitions/</loc>
-      </url>
-      <url>
-        <loc>https://docs.datex2.eu/exchange-2026/01-exchange-modelling-framework/</loc>
-      </url>
-      <url>
-        <loc>https://docs.datex2.eu/exchange-2026/02-platform-independent-model-pim/</loc>
-      </url>
-      <url>
-        <loc>https://docs.datex2.eu/exchange-2026/03-platform-specific-model-psm-for-soap-web-services/</loc>
-      </url>
-      <url>
-        <loc>https://docs.datex2.eu/exchange-2026/04-information-delivery-fep-ep-pim-and-soap-ws-psm-definition/</loc>
-      </url>
-      <url>
-        <loc>https://docs.datex2.eu/exchange-2026/05-snapshot-pull/</loc>
-      </url>
-      <url>
-        <loc>https://docs.datex2.eu/exchange-2026/06-snapshot-push/</loc>
-      </url>
-      <url>
-        <loc>https://docs.datex2.eu/exchange-2026/07-simple-push/</loc>
-      </url>
-      <url>
-        <loc>https://docs.datex2.eu/exchange-2026/08-stateful-push/</loc>
-      </url>
-      <url>
         <loc>https://docs.datex2.eu/exchange-2026/_nutshell/</loc>
       </url>
       <url>
@@ -170,6 +146,36 @@
       </url>
       <url>
         <loc>https://docs.datex2.eu/exchange-2026/cits/stateful-cis/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/downloads/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/exchange-modelling-framework/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/information-delivery/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/information-delivery/simple-push/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/information-delivery/snapshot-pull/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/information-delivery/snapshot-push/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/information-delivery/stateful-push/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/platform-independent-model-pim/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/platform-specific-model-psm-for-soap-web-services/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datex2.eu/exchange-2026/terms-and-definitions/</loc>
       </url>
       <url>
         <loc>https://docs.datex2.eu/json/</loc>

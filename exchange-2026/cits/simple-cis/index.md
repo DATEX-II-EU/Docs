@@ -213,13 +213,13 @@ Figure 34 - Simple CIS sequence diagram for Service Feedback
 
 #### Support information processing
 
-While the workflow to enable the support to information processing is defined in [snapshot-push data delivery](<https://docs.datex2.eu/exchange-2026/06-snapshot-push/index.md#data-delivery>), the information needed to enable such information process are described in the Basic Exchange Data Model at [Annex C](<https://docs.datex2.eu/exchange-2026/annex/annex-c-basic-exchange-data-model-and-data-dictionary/index.md>), specifically at CIS Information description.
+While the workflow to enable the support to information processing is defined in [snapshot-push data delivery](<https://docs.datex2.eu/exchange-2026/information-delivery/snapshot-push/index.md#data-delivery>), the information needed to enable such information process are described in the Basic Exchange Data Model at [Annex C](<https://docs.datex2.eu/exchange-2026/annex/annex-c-basic-exchange-data-model-and-data-dictionary/index.md>), specifically at CIS Information description.
 
 Predefined services are possible as well as not predefined services, which are enabled by specific attributes in the CIS Information classes.
 
 #### Distributed transaction
 
-While the workflow to enable the support to distribute not atomic transactions processing is defined in [snapshot-push data delivery](<https://docs.datex2.eu/exchange-2026/06-snapshot-push/index.md#data-delivery>), the information needed to enable such information process are described in the Basic Exchange Data Model at [Annex C](<https://docs.datex2.eu/exchange-2026/annex/annex-c-basic-exchange-data-model-and-data-dictionary/index.md#c25-the-cisinformation-class-diagram>), specifically at "CIS Information" description.
+While the workflow to enable the support to distribute not atomic transactions processing is defined in [snapshot-push data delivery](<https://docs.datex2.eu/exchange-2026/information-delivery/snapshot-push/index.md#data-delivery>), the information needed to enable such information process are described in the Basic Exchange Data Model at [Annex C](<https://docs.datex2.eu/exchange-2026/annex/annex-c-basic-exchange-data-model-and-data-dictionary/index.md#c25-the-cisinformation-class-diagram>), specifically at "CIS Information" description.
 
 Predefined services are possible as well as not predefined services, which are enabled by specific attributes in the "CIS Information" classes.
 

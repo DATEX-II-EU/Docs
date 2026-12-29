@@ -82,15 +82,6 @@
 
 ## Exchange 2026
 
-- [Terms and abbreviations](<https://docs.datex2.eu/exchange-2026/00-terms-and-definitions/index.md>)
-- [Exchange modelling framework](<https://docs.datex2.eu/exchange-2026/01-exchange-modelling-framework/index.md>)
-- [Platform Independent Model (PIM)](<https://docs.datex2.eu/exchange-2026/02-platform-independent-model-pim/index.md>)
-- [Platform Specific Model (PSM) for SOAP Web Services](<https://docs.datex2.eu/exchange-2026/03-platform-specific-model-psm-for-soap-web-services/index.md>)
-- [Information Delivery FEP +EP PIM and SOAP WS PSM definition](<https://docs.datex2.eu/exchange-2026/04-information-delivery-fep-ep-pim-and-soap-ws-psm-definition/index.md>)
-- [Snapshot Pull](<https://docs.datex2.eu/exchange-2026/05-snapshot-pull/index.md>)
-- [Snapshot Push](<https://docs.datex2.eu/exchange-2026/06-snapshot-push/index.md>)
-- [Simple Push](<https://docs.datex2.eu/exchange-2026/07-simple-push/index.md>)
-- [Stateful Push](<https://docs.datex2.eu/exchange-2026/08-stateful-push/index.md>)
 - [Exchange 2026 in a nutshell](<https://docs.datex2.eu/exchange-2026/_nutshell/index.md>)
 - [Annex A (informative) Methodology presentation](<https://docs.datex2.eu/exchange-2026/annex/annex-a-methodology-presentation/index.md>)
 - [Annex B (normative) Definition of requirements](<https://docs.datex2.eu/exchange-2026/annex/annex-b-definition-of-requirements/index.md>)
@@ -107,10 +98,20 @@
 - [Annex M (informative) Cybersecurity Architecture Repository, Abstract Building Blocks](<https://docs.datex2.eu/exchange-2026/annex/annex-m-cybersecurity-architecture-repository-abstract-building-blocks/index.md>)
 - [Annex N ( informative ) Cybersecurity Architecture, Implementing Building Blocks Repository](<https://docs.datex2.eu/exchange-2026/annex/annex-n-cybersecurity-architecture-implementing-building-blocks-repository/index.md>)
 - [Annex O - A methodology to choose the ABB and IBB](<https://docs.datex2.eu/exchange-2026/annex/annex-o-a-methodology-to-choose-the-abb-and-ibb/index.md>)
-- [Collaborative ITS Services (CIS) FEP+EP PIM and SOAP WS PSM definition](<https://docs.datex2.eu/exchange-2026/cits/index.md>)
+- [Collaborative ITS Services](<https://docs.datex2.eu/exchange-2026/cits/index.md>)
 - [Simple CIS](<https://docs.datex2.eu/exchange-2026/cits/simple-cis/index.md>)
 - [Stateful CIS](<https://docs.datex2.eu/exchange-2026/cits/stateful-cis/index.md>)
+- [Downloads](<https://docs.datex2.eu/exchange-2026/downloads/index.md>)
+- [Exchange modelling framework](<https://docs.datex2.eu/exchange-2026/exchange-modelling-framework/index.md>)
 - [Exchange 2026](<https://docs.datex2.eu/exchange-2026/index.md>)
+- [Information Delivery](<https://docs.datex2.eu/exchange-2026/information-delivery/index.md>)
+- [Simple Push](<https://docs.datex2.eu/exchange-2026/information-delivery/simple-push/index.md>)
+- [Snapshot Pull](<https://docs.datex2.eu/exchange-2026/information-delivery/snapshot-pull/index.md>)
+- [Snapshot Push](<https://docs.datex2.eu/exchange-2026/information-delivery/snapshot-push/index.md>)
+- [Stateful Push](<https://docs.datex2.eu/exchange-2026/information-delivery/stateful-push/index.md>)
+- [Platform Independent Model](<https://docs.datex2.eu/exchange-2026/platform-independent-model-pim/index.md>)
+- [Platform Specific Model](<https://docs.datex2.eu/exchange-2026/platform-specific-model-psm-for-soap-web-services/index.md>)
+- [Terms and abbreviations](<https://docs.datex2.eu/exchange-2026/terms-and-definitions/index.md>)
 
 ## Recommended profiles
 

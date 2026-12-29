@@ -1,6 +1,6 @@
 # Basics of DATEX II
 
-[![](<https://docs.datex2.eu/_static/images/LevelsOfDATEXII_0.png>)](<https://docs.datex2.eu/_static/images/LevelsOfDATEXII_0.png>)
+[![](<https://docs.datex2.eu/_static/images/LevelsOfDATEXII_0.png>)](</_static/images/LevelsOfDATEXII_0.png>)
 
 The basic level of support is for people who are interested in using DATEX II but want to get to know the basics: the what, when, why and how.
 

@@ -8,7 +8,7 @@ This "Stateful Push" adds extra features to the "Snapshot Push" exchange pattern
 
 To describe the exchange pattern/FEP at PIM level all the features are described in a general abstract format, independently from the specific technologic platform in which this model will be implemented (e.g. http/get XML or Web services).
 
-| **Features area** | **Feature** | **Stateful Push available** |
+| Features area | Feature | Stateful Push available |
 | --- | --- | --- |
 | Subscription contract | Contract | N |
 |  | Catalogue | N |
@@ -26,7 +26,7 @@ To describe the exchange pattern/FEP at PIM level all the features are described
 |  | Communication | At PSM level |
 | Security | Security | At PSM level after IBBs selection |
 
-Table 12 – Selection of features for Stateful Push
+Table 12 - Selection of features for Stateful Push
 
 ## Exchange pattern messages definition
 
@@ -36,7 +36,7 @@ Information delivery business scenario description and definition state that dat
 
 [![Stateful Push exchange actors](<https://docs.datex2.eu/exchange-2026/images/image030.png>)](<https://docs.datex2.eu/exchange-2026/images/image030.png>)
 
-Figure 26 – Stateful Push exchange actors
+Figure 26 - Stateful Push exchange actors
 
 The "Stateful Push" exchange pattern is described in the following subclauses.
 
@@ -73,7 +73,7 @@ The client shall acknowledge the received message by a return information to the
 
 [![Stateful Push exchange subsystems, interface interactions and methods](<https://docs.datex2.eu/exchange-2026/images/image031.png>)](<https://docs.datex2.eu/exchange-2026/images/image031.png>)
 
-Figure 27 – Stateful Push exchange subsystems, interface interactions and methods
+Figure 27 - Stateful Push exchange subsystems, interface interactions and methods
 
 The supplier takes the initiative to push the data, or the snapshot data, under the following conditions:
 
@@ -134,9 +134,9 @@ Different messages or supplier/client interactions are exchanged in the Stateful
 | Snapshot Payload Push | Direct | putSnapshotdata | Push delivery of current available payload, i.e. snapshot after a first initialised session in caso of first connection or after an explicit snapshot realignment request from the client. It shall contain in exchange information the Session ID, previously obtained with OpenSession, referring which session it is pushing data. | Snapshot<br>Payload +<br>Exchange<br>Information<br>(MessageContainer) | N |
 | Keep Alive | Direct | keepAlive | Test exchange link and confirm session validity when no payload push update is needed.<br>It shall deliver the Session ID of a previously opened session, wrapped in Exchange Information. | Exchange<br>Information | N |
 | Close Session | Direct | closeSession | Message to gracefully close a delivery session, initiated by the supplier | Exchange<br>Information | N |
-| Exchange Information Return | Return | D2Exchange Infomation | Exchange information is returned from client to supplier to provide return status i.e. Success, Fail, Snapshot Synchronisation Request and to easy controls such as supplier and client identification. | Exchange<br>Information | N |
+| Exchange Information Return | Return | Exchange Information | Exchange information is returned from client to supplier to provide return status i.e. Success, Fail, Snapshot Synchronisation Request and to easy controls such as supplier and client identification. | Exchange<br>Information | N |
 
-Table 13 – List of message types and detailed content
+Table 13 - List of message types and detailed content
 
 ## State Diagrams
 
@@ -146,13 +146,13 @@ The following diagram (Figure 28) describes the client status as monitored and m
 
 [![Supplier-side Stateful Push state diagram](<https://docs.datex2.eu/exchange-2026/images/image032.png>)](<https://docs.datex2.eu/exchange-2026/images/image032.png>)
 
-Figure 28 – Supplier-side Stateful Push state diagram
+Figure 28 - Supplier-side Stateful Push state diagram
 
 The following diagram (Figure 29) describes the supplier status as monitored and managed by the client.
 
 [![Client-side Stateful Push state diagram](<https://docs.datex2.eu/exchange-2026/images/image033.png>)](<https://docs.datex2.eu/exchange-2026/images/image033.png>)
 
-Figure 29 – Client-side Stateful Push state diagram
+Figure 29 - Client-side Stateful Push state diagram
 
 Specific management in the initialisation and termination of a push process should be considered at the application level in the supplier and client systems.
 
@@ -197,9 +197,9 @@ When a session is "ON" the supplier pushes available payload data to the client 
 
 In case no payload is available a" Keep Alive" message is used to check session status for the supplier and the client.
 
-When no "Keep Alive" message or no payload is received, after a "Keep Alive" time-out the client invalidates the session on its side and returnsa "Close Session" message to prevent any attempt of push from the supplier.
+When no "Keep Alive" message or no payload is received, after a "Keep Alive" time-out the client invalidates the session on its side and returns a "Close Session" message to prevent any attempt of push from the supplier.
 
-If any push or keep alive fails the supplier invalidates the session and starts a new loop to open session.
+If any push or keep alive fails, the supplier invalidates the session and starts a new loop to open session.
 
 Realignment messages are managed when a session is opened, a global synchronisation request from the client is returned in opening session when needed. Further any global synchronisation may be asked by a client in any push return as well but this does not close the session.
 
@@ -207,7 +207,7 @@ Any message and return in the sequence diagram (Figure 30) will be mapped in PSM
 
 [![Stateful Push sequence diagram for session life cycle and data delivery](<https://docs.datex2.eu/exchange-2026/images/image034.png>)](<https://docs.datex2.eu/exchange-2026/images/image034.png>)
 
-Figure 30 – Stateful Push sequence diagram for session life cycle and data delivery
+Figure 30 - Stateful Push sequence diagram for session life cycle and data delivery
 
 #### Link monitoring
 

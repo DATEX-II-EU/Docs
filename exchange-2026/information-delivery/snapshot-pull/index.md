@@ -46,7 +46,7 @@ In a snapshot pull contex the supplier exchange system provides a mechanism to r
 
 In the context of the "Snapshot Pull" FEP +EP framework, to enable interoperability among client and supplier, all rules defined in this clause apply.
 
-A snapshot pull supplier exchange system shall realise a snapshot pull supplier interface which provides a "pullSnapshotData"method which implements the snapshot pull mechanism.
+A snapshot pull supplier exchange system shall realise a snapshot pull supplier interface which provides a "pullSnapshotData" method which implements the snapshot pull mechanism.
 
 A snapshot pull client exchange system shall realise a snapshot pull client interface which invokes the "pullSnapshotData" Method provided by the snapshot pull supplier interface to retrieve snapshot data.
 
@@ -54,7 +54,7 @@ Figure 15 shows the communication diagram for Snapshot Pull FEP + EP.
 
 In this FEP+EP framework the client "pulls" messages from the supplier.
 
-The client shall deliver in the pull request no information to the supplier
+The client shall deliver in the pull request no information to the supplier.
 
 The Supplier shall retun the client pull request by delivering a "MessageContainer" information which includes ExchangeInformation.
 
@@ -93,7 +93,7 @@ Dynamic Information information related are:
 
 - Payload Message.
 
-  - Payload messages should be delivered wrapped into a container (see basic exchange data model in the normative Annex C with exchange data).
+  - Payload messages should be delivered wrapped into a container (see basic exchange data model in the normative [Annex C](<https://docs.datex2.eu/exchange-2026/annex/annex-c-basic-exchange-data-model-and-data-dictionary/index.md>) with exchange data).
   - Payload messages may contain payload update timestamp which can be used to understand when payload has been created/updated for error management and processing saving.
 
 ## State Diagrams
@@ -224,6 +224,6 @@ Specific xsd definition profiled for the Snapshot Pull FEP+EP are available here
 
 > [!NOTE]
 >
-> Full model xsd definitions for Basic Exchange Data Model MessageContainer are available in Annex J, FEP+EP profiled xsd are strongly suggested to reduce data redundancy and enable clearer data exchange to implement.
+> Full model xsd definitions for Basic Exchange Data Model MessageContainer are available in [Annex J](<https://docs.datex2.eu/exchange-2026/annex/annex-j-xml-schemas-for-exchange-related-content/index.md>), FEP+EP profiled xsd are strongly suggested to reduce data redundancy and enable clearer data exchange to implement.
 
 An alternative implementation of Snapshot Pull is the "Snapshot Pull with simple http server" profile definition which specification are described at [Annex K](<https://docs.datex2.eu/exchange-2026/annex/annex-k-snapshot-pull-with-simple-http-server-profile-definition/index.md>)
